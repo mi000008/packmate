@@ -1,5 +1,6 @@
 // Connects the chat to Gemini through Firebase AI Logic.
 import { firebaseConfig, modelName } from "./config.js";
+import { fields } from "./trip.js";
 
 const SDK = "https://www.gstatic.com/firebasejs/13.5.1";
 
@@ -9,7 +10,7 @@ async function readFile(path) {
   return response.text();
 }
 
-// Returns a function that sends one message and resolves to { reply, ask }.
+// Returns a function that sends one message and resolves to { reply, ask, trip }.
 export async function connectStylist() {
   const [{ initializeApp }, ai, instructions, styleGuide] = await Promise.all([
     import(`${SDK}/firebase-app.js`),
@@ -31,8 +32,12 @@ export async function connectStylist() {
         responseSchema: ai.Schema.object({
           properties: {
             reply: ai.Schema.string(),
-            ask: ai.Schema.enumString({ enum: ["none", "occasions", "luggage"] }),
+            ask: ai.Schema.enumString({ enum: ["none", "occasions", "luggage", "summary"] }),
+            trip: ai.Schema.object({
+              properties: Object.fromEntries(fields.map(({ key }) => [key, ai.Schema.string()])),
+            }),
           },
+          optionalProperties: ["trip"],
         }),
       },
     }

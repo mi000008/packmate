@@ -10,4 +10,8 @@ export const firebaseConfig = {
   appId: "1:920600840876:web:86969bd51ed853d1bcad09",
 };
 
+// Address of the Apps Script web app that adds trips to the Google Sheet.
+// Empty means that saving is not connected yet.
+export const saveUrl = "";
+
 export const modelName = "gemini-3.5-flash-lite";

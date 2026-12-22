@@ -1,9 +1,11 @@
 import { connectStylist, isUnavailable } from "./stylist.js";
 import { startFixedQuestions } from "./fixed-questions.js";
+import { showSummary } from "./summary.js";
+import { fields, findProblem, isComplete, luggageOptions } from "./trip.js";
 
 const quickReplies = {
   occasions: { several: true, options: ["Sightseeing", "Elegant dinner", "Beach", "Business", "Party", "Nature"] },
-  luggage: { several: false, options: ["Carry-on only", "Checked suitcase", "Both"] },
+  luggage: { several: false, options: luggageOptions },
 };
 
 const log = document.querySelector("#log");
@@ -12,6 +14,8 @@ const form = document.querySelector("#composer");
 const input = document.querySelector("#message");
 const button = form.querySelector("button");
 const status = document.querySelector("#chat-status");
+const replyArea = document.querySelector(".reply-area");
+const summary = document.querySelector("#summary");
 
 let stylist = connectStylist();
 stylist.catch(() => {}); // A failed connection is handled when the first message is sent.
@@ -61,12 +65,20 @@ function showChoices(ask) {
   }
 }
 
-function show({ reply, ask, input: type = "text", done = false }) {
+function show({ reply, ask, input: type = "text", trip }) {
   addMessage("stylist", reply);
   showChoices(ask);
   input.type = type;
   input.placeholder = ask === "occasions" ? "Choose above, or write your own" : "Your answer";
-  form.hidden = done;
+  if (ask === "summary") {
+    if (isComplete(trip)) {
+      replyArea.hidden = true;
+      showSummary(summary, trip);
+    } else {
+      const field = fields.find(({ key }) => findProblem(key, trip ?? {}));
+      addMessage("stylist", `One detail needs fixing first. ${field.label}: ${findProblem(field.key, trip ?? {})}`);
+    }
+  }
   scrollToEnd();
 }
 
@@ -84,7 +96,7 @@ async function send(text) {
 
   if (fixed) {
     show(fixed.answer(text));
-    input.focus({ preventScroll: true });
+    if (!replyArea.hidden) input.focus({ preventScroll: true });
     return;
   }
 
@@ -106,7 +118,7 @@ async function send(text) {
     }
   }
   setBusy(false);
-  input.focus({ preventScroll: true });
+  if (!replyArea.hidden) input.focus({ preventScroll: true });
 }
 
 form.addEventListener("submit", (event) => {

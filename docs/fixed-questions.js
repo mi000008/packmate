@@ -1,4 +1,6 @@
 // The backup for when the AI is not available: the same trip details, asked one by one.
+import { findProblem } from "./trip.js";
+
 const questions = [
   { key: "destination", text: "Where are you going?" },
   { key: "start_date", text: "Which day do you leave?", input: "date" },
@@ -8,18 +10,6 @@ const questions = [
   { key: "already_packed", text: "What have you already packed? Write \"nothing\" if you have not started." },
   { key: "style_notes", text: "Any style notes, such as favorite colors or a lot of walking? Write \"none\" to skip." },
 ];
-
-function findProblem(key, answer, trip) {
-  if (key === "start_date" && answer < localToday()) return "That day has already passed. Which day do you leave?";
-  if (key === "end_date" && answer < trip.start_date) return "That is before you leave. Which day do you come back?";
-  return null;
-}
-
-function localToday() {
-  const now = new Date();
-  const pad = (number) => String(number).padStart(2, "0");
-  return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
-}
 
 // Returns the first question and a function that takes an answer and returns the next one.
 export function startFixedQuestions() {
@@ -34,18 +24,13 @@ export function startFixedQuestions() {
 
   function answer(text) {
     const { key } = questions[index];
-    const problem = findProblem(key, text, trip);
-    if (problem) return { ...current(), reply: problem };
-
     trip[key] = text;
+    const problem = findProblem(key, trip);
+    if (problem) return { ...current(), reply: `${problem} ${questions[index].text}` };
+
     index += 1;
     if (index < questions.length) return current();
-    return {
-      reply: `Thank you. ${trip.destination}, ${trip.start_date} to ${trip.end_date}. I have every detail, but I cannot save trips yet.`,
-      ask: "none",
-      input: "text",
-      done: true,
-    };
+    return { reply: "Thank you. Please check your trip before saving it.", ask: "summary", trip };
   }
 
   return { first: current(), answer };
