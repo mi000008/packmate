@@ -4,6 +4,7 @@
   --ink: #35191f;
   --muted: #795a60;
   --line: #a98a90;
+  --tint: #f2dcdb;
   --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --sans: "Avenir Next", Avenir, "Segoe UI", Roboto, sans-serif;
 }
@@ -56,15 +57,79 @@ h1 {
   text-wrap: pretty;
 }
 
+[hidden] { display: none !important; }
+
+.log { width: 100%; }
+
+.message {
+  width: fit-content;
+  max-width: 85%;
+  margin: 0 0 1.25rem;
+  text-align: left;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.message.user {
+  margin-left: auto;
+  padding: 0.625rem 1rem;
+  border-radius: 1rem;
+  background: var(--tint);
+}
+
+.reply-area {
+  width: 100%;
+  margin-top: 2rem;
+}
+
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.choices button {
+  min-height: 2.75rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--burgundy);
+  border-radius: 1.375rem;
+  background: none;
+  color: var(--burgundy);
+  font: inherit;
+  cursor: pointer;
+}
+
+.choices button[aria-pressed="true"] {
+  background: var(--burgundy);
+  color: var(--blush);
+}
+
+button:focus-visible {
+  outline: 2px solid var(--burgundy);
+  outline-offset: 3px;
+}
+
+/* Once the conversation starts, the welcome shrinks and the field stays at the bottom. */
+.chatting main { justify-content: flex-start; padding-bottom: 0; }
+.chatting .mascot { width: 4rem; margin-bottom: 1.5rem; }
+.chatting h1, .chatting .intro { display: none; }
+.chatting .reply-area {
+  position: sticky;
+  bottom: 0;
+  margin-top: auto;
+  padding: 1rem 0 max(0.75rem, env(safe-area-inset-bottom));
+  background: var(--blush);
+}
+
 .composer {
   width: 100%;
-  margin-top: 2.5rem;
   display: flex;
   gap: 0.75rem;
   border-bottom: 1px solid var(--line);
 }
 
-.composer:focus-within { border-color: var(--burgundy); }
+.composer:focus-within { border-color: var(--burgundy); box-shadow: 0 1px 0 var(--burgundy); }
 
 .composer input {
   flex: 1;
@@ -75,6 +140,7 @@ h1 {
   background: none;
   color: var(--ink);
   font: inherit;
+  outline: none; /* the line under the field turns burgundy instead */
 }
 
 .composer input::placeholder { color: var(--muted); opacity: 1; }
@@ -92,7 +158,8 @@ h1 {
 .composer button:disabled { color: var(--muted); cursor: default; }
 
 .status {
-  margin: 0.75rem 0 0;
+  min-height: 1.6em;
+  margin: 0.5rem 0 0;
   font-size: 0.9375rem;
   color: var(--muted);
 }
