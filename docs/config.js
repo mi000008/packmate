@@ -11,7 +11,7 @@ export const firebaseConfig = {
 };
 
 // Address of the Apps Script web app that adds trips to the Google Sheet.
-// Empty means that saving is not connected yet.
-export const saveUrl = "";
+// It is public, but it can only add trips. Empty means that saving is not connected.
+export const saveUrl = "https://script.google.com/macros/s/AKfycbyH38lsHAQvD6IKo5JKUGi8scAJuP7sHw-f0DSNBgZhWjazcy4sEwx0JO8hBN60_x5dNw/exec";
 
 export const modelName = "gemini-3.5-flash-lite";
