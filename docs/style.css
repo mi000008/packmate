@@ -223,6 +223,10 @@ button:focus-visible {
   color: var(--muted);
 }
 
+.legal { margin: 1rem 0 0; font-size: 0.8125rem; color: var(--muted); }
+.legal a { color: inherit; }
+.chatting .legal { display: none; }
+
 .visually-hidden {
   position: absolute;
   width: 1px;

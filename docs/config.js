@@ -14,4 +14,8 @@ export const firebaseConfig = {
 // It is public, but it can only add trips. Empty means that saving is not connected.
 export const saveUrl = "https://script.google.com/macros/s/AKfycbyH38lsHAQvD6IKo5JKUGi8scAJuP7sHw-f0DSNBgZhWjazcy4sEwx0JO8hBN60_x5dNw/exec";
 
+// Public reCAPTCHA site key. Firebase App Check uses it to confirm that requests come from this site.
+// The matching secret key is stored only in the Firebase console.
+export const recaptchaSiteKey = "6LeJTE4uAAAAAAkFpdRcpG7nRDR1c84R6JGpWB2P";
+
 export const modelName = "gemini-3.5-flash-lite";
