@@ -19,6 +19,8 @@ const replyArea = document.querySelector(".reply-area");
 let stylist = connectStylist();
 stylist.catch(() => {}); // A failed connection is handled when the first message is sent.
 let fixed = null; // Set when the chat switches to the fixed questions.
+let known = {}; // The trip details so far, so the fixed questions can continue from there.
+let lastAsk = "none"; // What the last reply asked about.
 let appNote = ""; // Something the AI should know that the user did not type.
 
 function addMessage(author, text) {
@@ -87,8 +89,10 @@ function show({ reply, ask, input: type = "text", trip }) {
 
 function switchToFixedQuestions(text, error) {
   const firstMessage = log.querySelectorAll(".message.user").length === 1;
-  fixed = startFixedQuestions();
-  addMessage("stylist", `The AI is not available right now (${reasonFor(error)}). Let me ask you a few short questions.`);
+  // If the user was answering about occasions or luggage, that answer counts.
+  if (quickReplies[lastAsk]) known[lastAsk] = text;
+  fixed = startFixedQuestions(known);
+  addMessage("stylist", `The AI is not available right now (${reasonFor(error)}). Let us finish with a few short questions.`);
   show(fixed.first);
   // Offer a short first message, such as "New York", as the destination. A sentence is not a place.
   if (firstMessage && text.split(/\s+/).length <= 2) input.value = text;
@@ -123,6 +127,8 @@ async function send(text) {
     try {
       const answer = await askStylist(text);
       appNote = "";
+      known = { ...answer.trip };
+      lastAsk = answer.ask;
       show(answer);
     } catch (error) {
       switchToFixedQuestions(text, error);
@@ -135,6 +141,8 @@ async function send(text) {
 // After saving, the conversation goes on.
 function afterSaving(trip) {
   replyArea.hidden = false;
+  known = {};
+  lastAsk = "none";
   if (fixed) {
     fixed = startFixedQuestions();
     addMessage("stylist", "Your trip is saved. Your looks and packing list come next, but they are not ready yet. Do you want to add another trip?");

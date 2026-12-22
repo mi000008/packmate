@@ -42,8 +42,8 @@ Every reply has an "ask" field. The app uses it to show quick-reply buttons.
 - "none": everything else
 
 ## The "trip" field
-Fill it only when "ask" is "summary". Use only what the user told you.
-- start_date and end_date: like 2027-03-05
+Fill it in every reply with all the details known so far. Use only what the user told you, and leave unknown details empty. After a trip is saved, leave all of it empty until the user describes another trip.
+- start_date and end_date: like 2027-03-05, only when the exact day is known
 - occasions: events and activities, separated by commas. A lot of walking is a style note, not an occasion.
 - luggage: exactly "Carry-on only", "Checked suitcase" or "Both"
 - already_packed and style_notes: short text, or empty if the user gave none

@@ -12,25 +12,29 @@ const questions = [
 ];
 
 // Returns the first question and a function that takes an answer and returns the next one.
-export function startFixedQuestions() {
+// Details that are already known are not asked again.
+export function startFixedQuestions(known = {}) {
   const trip = {};
+  for (const { key } of questions) {
+    if (known[key] && !findProblem(key, { ...trip, [key]: known[key] })) trip[key] = known[key];
+  }
+  const missing = questions.filter(({ key }) => !trip[key]);
   let index = 0;
 
-  const current = () => ({
-    reply: questions[index].text,
-    ask: questions[index].ask ?? "none",
-    input: questions[index].input ?? "text",
-  });
+  function current() {
+    if (index === missing.length) return { reply: "Thank you. Please check your trip before saving it.", ask: "summary", trip };
+    const { text, ask = "none", input = "text" } = missing[index];
+    return { reply: text, ask, input };
+  }
 
   function answer(text) {
-    const { key } = questions[index];
+    const { key } = missing[index];
     trip[key] = text;
     const problem = findProblem(key, trip);
-    if (problem) return { ...current(), reply: `${problem} ${questions[index].text}` };
+    if (problem) return { ...current(), reply: `${problem} ${missing[index].text}` };
 
     index += 1;
-    if (index < questions.length) return current();
-    return { reply: "Thank you. Please check your trip before saving it.", ask: "summary", trip };
+    return current();
   }
 
   return { first: current(), answer };
