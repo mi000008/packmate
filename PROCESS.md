@@ -34,6 +34,7 @@ Answers to the open questions in the PRD:
 |---|---|---|
 | 2026-12-22 | Build the chatbot and live site first, not the skill | Claude Code first suggested starting with the skill. The user asked to start with the chatbot on a live site |
 | 2026-12-22 | Use Firebase AI Logic for the chatbot, instead of an AI key in Apps Script | It works on the free Spark plan and fits the Firebase site |
+| 2026-12-22 | The app reads the prepared suitcases from files in `docs/trips`, which the agent publishes | The program that saves trips stays add-only, so the public address cannot read the Sheet. These files are public, so only synthetic trips go there |
 | 2026-12-22 | Host the site on GitHub Pages instead of Firebase Hosting. Firebase stays for the chatbot AI | Firebase Hosting needed a terminal and a login code for each release, which was hard on an iPad. GitHub Pages updates the site after each push |
 
 ## 2. Main decisions, and why
@@ -61,10 +62,10 @@ Use concepts from human-computer interface guidelines and app design principles.
 ## 4. Two agent runs with different paths
 
 ### Run 1
-- Input:
-- Path the agent chose:
-- Why it chose it:
-- Result (link or screenshot):
+- Input: Budapest, 5 to 8 May 2027, carry-on only, sightseeing (2026-12-22)
+- Path the agent chose: daily looks, packing list and extras. No shopping list and no email draft
+- Why it chose it: the wardrobe covers the trip and there is no special event
+- Result (link or screenshot): https://mi000008.github.io/packmate/#trip=489218f1-c669-43b2-8304-088d62839cab. The Sheet tabs and calendar events are still to do
 
 ### Run 2
 - Input:

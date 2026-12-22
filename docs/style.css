@@ -181,6 +181,40 @@ button:focus-visible {
 .actions .primary { background: var(--burgundy); color: var(--blush); }
 .actions button:disabled { opacity: 0.55; cursor: default; }
 
+/* Suitcases that the agent has prepared. */
+.ready { width: 100%; margin-top: 2.5rem; text-align: left; }
+.ready h2, .result h3 { margin: 0 0 0.75rem; font: 400 1.375rem/1.2 var(--serif); }
+
+.ready a {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 1rem;
+  padding: 0.875rem 0;
+  border-top: 1px solid var(--line);
+  color: var(--burgundy);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.ready a:last-child { border-bottom: 1px solid var(--line); }
+.ready a span { color: var(--muted); font-weight: 400; }
+.chatting .ready { display: none; }
+
+.showing-result main { justify-content: flex-start; }
+.showing-result main > :not(.result) { display: none; }
+.result { width: 100%; text-align: left; }
+.result h2 { margin: 1rem 0 0; font: 400 clamp(2rem, 7vw, 2.875rem)/1.15 var(--serif); outline: none; }
+.result h3 { margin-top: 2.5rem; }
+.result h4 { margin: 1rem 0 0; font: 600 1.0625rem/1.6 var(--sans); }
+.result p { margin: 0.25rem 0 0; }
+.result ul { margin: 0; padding-left: 1.25rem; }
+.result li { margin-bottom: 0.25rem; }
+.result .note { color: var(--muted); }
+.result .look h4 { margin: 0; }
+.result .look { padding: 1rem 0; border-top: 1px solid var(--line); }
+.result a { display: inline-block; padding: 0.625rem 0; color: var(--burgundy); }
+
 .composer {
   width: 100%;
   display: flex;

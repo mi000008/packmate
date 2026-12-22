@@ -145,11 +145,11 @@ function afterSaving(trip) {
   lastAsk = "none";
   if (fixed) {
     fixed = startFixedQuestions();
-    addMessage("stylist", "Your trip is saved. Your looks and packing list come next, but they are not ready yet. Do you want to add another trip?");
+    addMessage("stylist", "Your trip is saved. Next, ask the agent in Claude Code to prepare it. Your suitcase then appears on the first page. Do you want to add another trip?");
     show(fixed.first);
   } else {
     appNote = `[App note: the user saved this trip: ${JSON.stringify(trip)}] `;
-    addMessage("stylist", "Your trip is saved. Your looks and packing list come next, but they are not ready yet. Until then, ask me anything about packing for it, or tell me about another trip.");
+    addMessage("stylist", "Your trip is saved. Next, ask the agent in Claude Code to prepare it. Your suitcase then appears on the first page. Until then, ask me anything about packing for it, or tell me about another trip.");
     input.placeholder = "What shoes should I take?";
     scrollToEnd();
   }
