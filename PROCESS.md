@@ -47,7 +47,8 @@ Use concepts from human-computer interface guidelines and app design principles.
 
 | Date | What it did or suggested | What was wrong | How we fixed it |
 |---|---|---|---|
-| | | | |
+| 2026-12-22 | Used the chat object of the Firebase SDK to keep the conversation | A browser test showed that after one failed message, trying again never worked | The app keeps its own history and only stores messages that got an answer |
+| 2026-12-22 | Scrolled to the newest message with a fixed margin | On a phone screen, the quick-reply buttons covered the last question | The page now scrolls to the end after the buttons appear |
 
 ## 4. Two agent runs with different paths
 
