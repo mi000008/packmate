@@ -22,7 +22,7 @@ export async function connectStylist() {
 
   const app = initializeApp(firebaseConfig);
   appCheck.initializeAppCheck(app, {
-    provider: new appCheck.ReCaptchaV3Provider(recaptchaSiteKey),
+    provider: new appCheck.ReCaptchaEnterpriseProvider(recaptchaSiteKey),
     isTokenAutoRefreshEnabled: true,
   });
 
