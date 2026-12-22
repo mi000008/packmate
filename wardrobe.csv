@@ -1,0 +1,30 @@
+item_id,name,category,color,warmth_1_5,formality_1_5,good_for_walking,notes
+W01,Camel wool coat,outerwear,camel,4,4,yes,not waterproof
+W02,Black blazer,outerwear,black,2,4,yes,light layer only
+W03,Black turtleneck,top,black,3,3,yes,layering
+W04,Cream sweater,top,cream,4,3,yes,layering
+W05,Cream silk blouse,top,cream,1,4,yes,delicate
+W06,White cotton T-shirt,top,white,1,1,yes,basic
+W07,Light blue linen shirt,top,light blue,1,3,yes,sun cover
+W08,Flared blue jeans,bottom,blue,2,3,yes,
+W09,Slim blue jeans,bottom,blue,2,2,yes,fits inside tall boots
+W10,Black tailored pants,bottom,black,2,4,yes,
+W11,Beige linen pants,bottom,beige,1,3,yes,hot weather
+W12,Green midi skirt,bottom,green,2,4,yes,covers knees
+W13,Burgundy knit dress,dress,burgundy,3,4,yes,covers knees
+W14,Long black dress,dress,black,1,5,no,evening
+W15,Terracotta summer dress,dress,terracotta,1,3,yes,hot weather
+W16,White beach dress,dress,white,1,2,yes,beach
+W17,Black high heels,shoes,black,1,5,no,evening and short distances
+W18,Tall brown boots,shoes,brown,3,4,no,heeled and short distances
+W19,Tall flat black boots,shoes,black,3,3,yes,long walks
+W20,Tan flat sandals,shoes,tan,1,3,yes,hot weather
+W21,Burgundy scarf,accessory,burgundy,3,3,yes,can cover shoulders
+W22,Gold clutch,accessory,gold,1,5,no,evening
+W23,Leather handbag,accessory,camel,1,4,yes,day and evening
+W24,Straw hat,accessory,natural,1,2,yes,sun protection
+W25,Black swimsuit,swimwear,black,1,1,no,beach
+W26,Denim shorts,bottom,blue,1,2,yes,hot weather
+W27,White tailored shorts,bottom,white,1,3,yes,hot weather
+W28,Short pink dress,dress,pink,1,3,yes,above the knee
+W29,Short black dress,dress,black,2,4,yes,long sleeves and above the knee
