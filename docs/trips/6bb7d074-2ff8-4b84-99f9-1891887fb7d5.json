@@ -1,0 +1,305 @@
+{
+  "trip_id": "6bb7d074-2ff8-4b84-99f9-1891887fb7d5",
+  "destination": "Paris",
+  "start_date": "2026-12-24",
+  "end_date": "2026-12-31",
+  "luggage": "Carry-on only",
+  "weather": "Typical late December: about 8°C in the day and 3°C at night, often damp. This is general climate knowledge, because the weather service was not available.",
+  "looks": [
+    {
+      "day": 1,
+      "occasion": "Nature",
+      "items": [
+        {
+          "item_id": "W04",
+          "name": "Cream sweater"
+        },
+        {
+          "item_id": "W09",
+          "name": "Slim blue jeans"
+        },
+        {
+          "item_id": "W01",
+          "name": "Camel wool coat"
+        },
+        {
+          "item_id": "W21",
+          "name": "Burgundy scarf"
+        },
+        {
+          "item_id": "W19",
+          "name": "Tall flat black boots"
+        }
+      ],
+      "reason": "The warm sweater and coat suit a cold arrival day."
+    },
+    {
+      "day": 2,
+      "occasion": "Nature",
+      "items": [
+        {
+          "item_id": "W03",
+          "name": "Black turtleneck"
+        },
+        {
+          "item_id": "W08",
+          "name": "Flared blue jeans"
+        },
+        {
+          "item_id": "W01",
+          "name": "Camel wool coat"
+        },
+        {
+          "item_id": "W21",
+          "name": "Burgundy scarf"
+        },
+        {
+          "item_id": "W19",
+          "name": "Tall flat black boots"
+        }
+      ],
+      "reason": "The turtleneck keeps the neck warm on a walk."
+    },
+    {
+      "day": 3,
+      "occasion": "Nature",
+      "items": [
+        {
+          "item_id": "W07",
+          "name": "Light blue linen shirt"
+        },
+        {
+          "item_id": "W04",
+          "name": "Cream sweater"
+        },
+        {
+          "item_id": "W09",
+          "name": "Slim blue jeans"
+        },
+        {
+          "item_id": "W01",
+          "name": "Camel wool coat"
+        },
+        {
+          "item_id": "W21",
+          "name": "Burgundy scarf"
+        },
+        {
+          "item_id": "W19",
+          "name": "Tall flat black boots"
+        }
+      ],
+      "reason": "A linen shirt under the sweater adds a thin, warm layer."
+    },
+    {
+      "day": 4,
+      "occasion": "Nature",
+      "items": [
+        {
+          "item_id": "W03",
+          "name": "Black turtleneck"
+        },
+        {
+          "item_id": "W09",
+          "name": "Slim blue jeans"
+        },
+        {
+          "item_id": "W01",
+          "name": "Camel wool coat"
+        },
+        {
+          "item_id": "W21",
+          "name": "Burgundy scarf"
+        },
+        {
+          "item_id": "W19",
+          "name": "Tall flat black boots"
+        }
+      ],
+      "reason": "Slim jeans fit inside the tall boots on wet paths."
+    },
+    {
+      "day": 5,
+      "occasion": "Nature",
+      "items": [
+        {
+          "item_id": "W04",
+          "name": "Cream sweater"
+        },
+        {
+          "item_id": "W08",
+          "name": "Flared blue jeans"
+        },
+        {
+          "item_id": "W01",
+          "name": "Camel wool coat"
+        },
+        {
+          "item_id": "W21",
+          "name": "Burgundy scarf"
+        },
+        {
+          "item_id": "W19",
+          "name": "Tall flat black boots"
+        }
+      ],
+      "reason": "Comfortable and warm for a long walk."
+    },
+    {
+      "day": 6,
+      "occasion": "Nature",
+      "items": [
+        {
+          "item_id": "W03",
+          "name": "Black turtleneck"
+        },
+        {
+          "item_id": "W04",
+          "name": "Cream sweater"
+        },
+        {
+          "item_id": "W09",
+          "name": "Slim blue jeans"
+        },
+        {
+          "item_id": "W01",
+          "name": "Camel wool coat"
+        },
+        {
+          "item_id": "W21",
+          "name": "Burgundy scarf"
+        },
+        {
+          "item_id": "W19",
+          "name": "Tall flat black boots"
+        }
+      ],
+      "reason": "Two knits together, for the coldest day."
+    },
+    {
+      "day": 7,
+      "occasion": "Nature",
+      "items": [
+        {
+          "item_id": "W07",
+          "name": "Light blue linen shirt"
+        },
+        {
+          "item_id": "W04",
+          "name": "Cream sweater"
+        },
+        {
+          "item_id": "W08",
+          "name": "Flared blue jeans"
+        },
+        {
+          "item_id": "W01",
+          "name": "Camel wool coat"
+        },
+        {
+          "item_id": "W21",
+          "name": "Burgundy scarf"
+        },
+        {
+          "item_id": "W19",
+          "name": "Tall flat black boots"
+        }
+      ],
+      "reason": "Layers you can open when the walk warms you up."
+    },
+    {
+      "day": 8,
+      "occasion": "Nature",
+      "items": [
+        {
+          "item_id": "W03",
+          "name": "Black turtleneck"
+        },
+        {
+          "item_id": "W04",
+          "name": "Cream sweater"
+        },
+        {
+          "item_id": "W08",
+          "name": "Flared blue jeans"
+        },
+        {
+          "item_id": "W01",
+          "name": "Camel wool coat"
+        },
+        {
+          "item_id": "W21",
+          "name": "Burgundy scarf"
+        },
+        {
+          "item_id": "W19",
+          "name": "Tall flat black boots"
+        }
+      ],
+      "reason": "The heaviest pieces are on you for the trip home."
+    }
+  ],
+  "packing_list": [
+    {
+      "item_id": "W01",
+      "name": "Camel wool coat"
+    },
+    {
+      "item_id": "W03",
+      "name": "Black turtleneck"
+    },
+    {
+      "item_id": "W04",
+      "name": "Cream sweater"
+    },
+    {
+      "item_id": "W07",
+      "name": "Light blue linen shirt"
+    },
+    {
+      "item_id": "W08",
+      "name": "Flared blue jeans"
+    },
+    {
+      "item_id": "W09",
+      "name": "Slim blue jeans"
+    },
+    {
+      "item_id": "W19",
+      "name": "Tall flat black boots"
+    },
+    {
+      "item_id": "W21",
+      "name": "Burgundy scarf"
+    }
+  ],
+  "extras": [
+    {
+      "item": "Small umbrella",
+      "reason": "The wool coat is not waterproof."
+    },
+    {
+      "item": "Thick socks",
+      "reason": "Long walks in the cold need warm feet."
+    },
+    {
+      "item": "European power adapter (type C or E)",
+      "reason": "France uses European sockets."
+    }
+  ],
+  "shopping_list": [],
+  "decision": {
+    "chosen": [
+      "Eight daily looks from six clothes and one pair of shoes",
+      "A packing list with only the pieces the looks use",
+      "Three small extras"
+    ],
+    "rejected": [
+      "Calendar events: another saved trip has the same dates and city, so the user should first say which one is real",
+      "Shopping list: the wardrobe covers the trip",
+      "Email draft: there is no special event",
+      "Heels and dresses: they do not suit nature walks"
+    ],
+    "reason": "Cold days outdoors with a carry-on: two knits, two jeans and a shirt make eight layered looks."
+  }
+}

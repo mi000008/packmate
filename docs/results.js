@@ -75,7 +75,7 @@ open();
 
 load("index").then((trips) => {
   for (const trip of trips) {
-    const link = make("a", trip.destination, { href: `#trip=${trip.trip_id}` });
+    const link = make("a", `${trip.destination}: ${trip.occasions}`, { href: `#trip=${trip.trip_id}` });
     link.append(make("span", date(trip.start_date)));
     ready.append(link);
   }

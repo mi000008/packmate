@@ -1,0 +1,268 @@
+{
+  "trip_id": "fdd48ec6-03e7-4c43-9813-d0ffaffd73fb",
+  "destination": "Paris, France",
+  "start_date": "2027-03-08",
+  "end_date": "2027-03-12",
+  "luggage": "Checked suitcase",
+  "weather": "Typical weather, from the same dates in the last three years: 14°C in the day, 6°C at night, and rain on about half of the days.",
+  "looks": [
+    {
+      "day": 1,
+      "occasion": "Sightseeing",
+      "items": [
+        {
+          "item_id": "W03",
+          "name": "Black turtleneck"
+        },
+        {
+          "item_id": "W09",
+          "name": "Slim blue jeans"
+        },
+        {
+          "item_id": "W01",
+          "name": "Camel wool coat"
+        },
+        {
+          "item_id": "W19",
+          "name": "Tall flat black boots"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        }
+      ],
+      "reason": "Slim jeans fit inside the flat boots, which are good for long walks."
+    },
+    {
+      "day": 2,
+      "occasion": "Sightseeing",
+      "items": [
+        {
+          "item_id": "W04",
+          "name": "Cream sweater"
+        },
+        {
+          "item_id": "W09",
+          "name": "Slim blue jeans"
+        },
+        {
+          "item_id": "W01",
+          "name": "Camel wool coat"
+        },
+        {
+          "item_id": "W21",
+          "name": "Burgundy scarf"
+        },
+        {
+          "item_id": "W19",
+          "name": "Tall flat black boots"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        }
+      ],
+      "reason": "A warm sweater for a cool morning, with the scarf as the accent."
+    },
+    {
+      "day": 3,
+      "occasion": "Sightseeing",
+      "items": [
+        {
+          "item_id": "W04",
+          "name": "Cream sweater"
+        },
+        {
+          "item_id": "W12",
+          "name": "Green midi skirt"
+        },
+        {
+          "item_id": "W01",
+          "name": "Camel wool coat"
+        },
+        {
+          "item_id": "W19",
+          "name": "Tall flat black boots"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        }
+      ],
+      "reason": "The green skirt changes the mood, and the boots keep it comfortable."
+    },
+    {
+      "day": 3,
+      "occasion": "Elegant dinner",
+      "items": [
+        {
+          "item_id": "W13",
+          "name": "Burgundy knit dress"
+        },
+        {
+          "item_id": "W01",
+          "name": "Camel wool coat"
+        },
+        {
+          "item_id": "W17",
+          "name": "Black high heels"
+        },
+        {
+          "item_id": "W22",
+          "name": "Gold clutch"
+        }
+      ],
+      "reason": "A warm knit dress with your heels, for a short distance only. No dinner day was given, so wear it on that evening."
+    },
+    {
+      "day": 4,
+      "occasion": "Sightseeing",
+      "items": [
+        {
+          "item_id": "W03",
+          "name": "Black turtleneck"
+        },
+        {
+          "item_id": "W12",
+          "name": "Green midi skirt"
+        },
+        {
+          "item_id": "W01",
+          "name": "Camel wool coat"
+        },
+        {
+          "item_id": "W19",
+          "name": "Tall flat black boots"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        }
+      ],
+      "reason": "The same skirt looks new with a black top."
+    },
+    {
+      "day": 5,
+      "occasion": "Sightseeing",
+      "items": [
+        {
+          "item_id": "W03",
+          "name": "Black turtleneck"
+        },
+        {
+          "item_id": "W10",
+          "name": "Black tailored pants"
+        },
+        {
+          "item_id": "W01",
+          "name": "Camel wool coat"
+        },
+        {
+          "item_id": "W21",
+          "name": "Burgundy scarf"
+        },
+        {
+          "item_id": "W19",
+          "name": "Tall flat black boots"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        }
+      ],
+      "reason": "Simple and warm for the trip home."
+    }
+  ],
+  "packing_list": [
+    {
+      "item_id": "W01",
+      "name": "Camel wool coat"
+    },
+    {
+      "item_id": "W03",
+      "name": "Black turtleneck"
+    },
+    {
+      "item_id": "W04",
+      "name": "Cream sweater"
+    },
+    {
+      "item_id": "W09",
+      "name": "Slim blue jeans"
+    },
+    {
+      "item_id": "W10",
+      "name": "Black tailored pants"
+    },
+    {
+      "item_id": "W12",
+      "name": "Green midi skirt"
+    },
+    {
+      "item_id": "W13",
+      "name": "Burgundy knit dress"
+    },
+    {
+      "item_id": "W17",
+      "name": "Black high heels"
+    },
+    {
+      "item_id": "W19",
+      "name": "Tall flat black boots"
+    },
+    {
+      "item_id": "W21",
+      "name": "Burgundy scarf"
+    },
+    {
+      "item_id": "W22",
+      "name": "Gold clutch"
+    },
+    {
+      "item_id": "W23",
+      "name": "Leather handbag"
+    }
+  ],
+  "extras": [
+    {
+      "item": "Small umbrella",
+      "reason": "It rains on about half of the days, and the wool coat is not waterproof."
+    },
+    {
+      "item": "Blister plasters",
+      "reason": "You plan a lot of walking."
+    },
+    {
+      "item": "European power adapter (type C or E)",
+      "reason": "France uses European sockets."
+    }
+  ],
+  "shopping_list": [
+    {
+      "missing_item": "Comfortable sneakers",
+      "why": "With a lot of walking, the feet need a second pair to alternate with the flat boots.",
+      "suggestions": "White or black leather sneakers, already broken in before the trip"
+    },
+    {
+      "missing_item": "Waterproof jacket",
+      "why": "Rain is likely on about half of the days, and no coat in the wardrobe is waterproof.",
+      "suggestions": "A light jacket in black or beige that fits over a sweater"
+    }
+  ],
+  "decision": {
+    "chosen": [
+      "Five daily looks and one dinner look",
+      "Flat boots from the wardrobe, because the packed heels do not suit long walks",
+      "Sneakers and a waterproof jacket on the shopping list",
+      "One calendar event per daily look",
+      "Three small extras"
+    ],
+    "rejected": [
+      "Heels for sightseeing: they only suit short distances",
+      "Dinner event in the calendar: no dinner day was given",
+      "Restaurant email draft: waiting for access to the test Gmail account",
+      "Capsule wardrobe: there is a checked suitcase, so it is not needed"
+    ],
+    "reason": "A lot of walking, likely rain and only heels packed, so comfort came first. The heels stay for the dinner."
+  }
+}

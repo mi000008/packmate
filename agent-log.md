@@ -10,4 +10,27 @@ No personal information here.
 - **Rejected:** shopping list (the wardrobe covers the trip), restaurant email (no special event), heels and evening dresses (only sightseeing), swimsuit (the baths are not in the plans).
 - **Sheet:** checked that the tabs had no rows for this trip, then wrote looks, packing list, extras and decision. Status is now "ready". The `wardrobe` tab was empty, so it was filled from `wardrobe.csv`.
 - **Calendar:** checked that the trip days had no events, then created 4 all-day events, one per look. Each one has the trip_id in its description, to avoid duplicates.
-- **Notes:** one other trip has a sentence as its destination. It needs a question to the user, not a guess.
+
+## 2026-12-22, Paris in March, trip fdd48ec6
+- **Situation:** 5 days, checked suitcase, a lot of walking, one elegant dinner. Only high heels are packed.
+- **Weather:** typical weather of the last three years: 14°C by day, 6°C at night, rain on 53% of the days.
+- **Chosen:** flat boots from the wardrobe instead of heels for walking, 5 daily looks and 1 dinner look, sneakers and a waterproof jacket on the shopping list, 5 calendar events, 3 extras.
+- **Rejected:** a dinner event (no dinner day was given), capsule wardrobe (checked suitcase).
+- **Not done yet:** restaurant email draft, because the test Gmail account is not connected.
+
+## 2026-12-22, Paris in December, trips 6bb7d074 and 78183b85
+- **Situation:** two saved trips with the same city and dates, one for nature and one for a party. 8 days, carry-on only.
+- **Weather:** both weather sources refused the requests, so general climate knowledge: 8°C by day, 3°C at night.
+- **Chosen:** one suitcase for each trip. 8 layered looks for nature. 8 daily looks and 1 party look for the party.
+- **Rejected:** calendar events, until the user says which trip is real. Shopping list (the wardrobe covers both).
+
+## 2026-12-22, Paris in May, trip 34b9dccb
+- **Situation:** 6 days, business, carry-on only. It overlaps with the Budapest trip.
+- **Weather:** general climate knowledge: 19°C by day, 10°C at night.
+- **Chosen:** 6 business looks from 7 clothes, 3 extras.
+- **Rejected:** calendar events, until the user says which trip is real. Shopping list (the wardrobe covers the trip).
+
+## 2026-12-22, trip 216d2c7f
+- **Situation:** the destination is a sentence that says March, but the dates are 22 January to 22 February.
+- **Chosen:** status "needs_info", and questions about the city and the exact dates.
+- **Rejected:** looks and packing list. That would be a guess.

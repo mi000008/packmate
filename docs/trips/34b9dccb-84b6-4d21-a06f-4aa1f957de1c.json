@@ -1,0 +1,235 @@
+{
+  "trip_id": "34b9dccb-84b6-4d21-a06f-4aa1f957de1c",
+  "destination": "Paris",
+  "start_date": "2027-05-05",
+  "end_date": "2027-05-10",
+  "luggage": "Carry-on only",
+  "weather": "Typical early May: about 19°C in the day and 10°C at night, with some rain. This is general climate knowledge, because the weather service was not available.",
+  "looks": [
+    {
+      "day": 1,
+      "occasion": "Business",
+      "items": [
+        {
+          "item_id": "W05",
+          "name": "Cream silk blouse"
+        },
+        {
+          "item_id": "W10",
+          "name": "Black tailored pants"
+        },
+        {
+          "item_id": "W02",
+          "name": "Black blazer"
+        },
+        {
+          "item_id": "W19",
+          "name": "Tall flat black boots"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        }
+      ],
+      "reason": "A classic first impression that is still easy to travel in."
+    },
+    {
+      "day": 2,
+      "occasion": "Business",
+      "items": [
+        {
+          "item_id": "W07",
+          "name": "Light blue linen shirt"
+        },
+        {
+          "item_id": "W12",
+          "name": "Green midi skirt"
+        },
+        {
+          "item_id": "W02",
+          "name": "Black blazer"
+        },
+        {
+          "item_id": "W19",
+          "name": "Tall flat black boots"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        }
+      ],
+      "reason": "The green skirt adds one color under a serious blazer."
+    },
+    {
+      "day": 3,
+      "occasion": "Business",
+      "items": [
+        {
+          "item_id": "W29",
+          "name": "Short black dress"
+        },
+        {
+          "item_id": "W02",
+          "name": "Black blazer"
+        },
+        {
+          "item_id": "W19",
+          "name": "Tall flat black boots"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        }
+      ],
+      "reason": "A black dress and blazer make a full outfit from two pieces."
+    },
+    {
+      "day": 4,
+      "occasion": "Business",
+      "items": [
+        {
+          "item_id": "W07",
+          "name": "Light blue linen shirt"
+        },
+        {
+          "item_id": "W10",
+          "name": "Black tailored pants"
+        },
+        {
+          "item_id": "W02",
+          "name": "Black blazer"
+        },
+        {
+          "item_id": "W19",
+          "name": "Tall flat black boots"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        }
+      ],
+      "reason": "A light shirt for a mild day."
+    },
+    {
+      "day": 5,
+      "occasion": "Business",
+      "items": [
+        {
+          "item_id": "W05",
+          "name": "Cream silk blouse"
+        },
+        {
+          "item_id": "W12",
+          "name": "Green midi skirt"
+        },
+        {
+          "item_id": "W02",
+          "name": "Black blazer"
+        },
+        {
+          "item_id": "W19",
+          "name": "Tall flat black boots"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        }
+      ],
+      "reason": "The silk blouse makes the skirt more formal."
+    },
+    {
+      "day": 6,
+      "occasion": "Business",
+      "items": [
+        {
+          "item_id": "W05",
+          "name": "Cream silk blouse"
+        },
+        {
+          "item_id": "W08",
+          "name": "Flared blue jeans"
+        },
+        {
+          "item_id": "W02",
+          "name": "Black blazer"
+        },
+        {
+          "item_id": "W19",
+          "name": "Tall flat black boots"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        }
+      ],
+      "reason": "Dressed enough for a last meeting, and relaxed for the trip home."
+    }
+  ],
+  "packing_list": [
+    {
+      "item_id": "W02",
+      "name": "Black blazer"
+    },
+    {
+      "item_id": "W05",
+      "name": "Cream silk blouse"
+    },
+    {
+      "item_id": "W07",
+      "name": "Light blue linen shirt"
+    },
+    {
+      "item_id": "W08",
+      "name": "Flared blue jeans"
+    },
+    {
+      "item_id": "W10",
+      "name": "Black tailored pants"
+    },
+    {
+      "item_id": "W12",
+      "name": "Green midi skirt"
+    },
+    {
+      "item_id": "W19",
+      "name": "Tall flat black boots"
+    },
+    {
+      "item_id": "W23",
+      "name": "Leather handbag"
+    },
+    {
+      "item_id": "W29",
+      "name": "Short black dress"
+    }
+  ],
+  "extras": [
+    {
+      "item": "Small umbrella",
+      "reason": "Short showers are common in May."
+    },
+    {
+      "item": "Travel steamer or wrinkle spray",
+      "reason": "The silk and linen pieces crease in a carry-on."
+    },
+    {
+      "item": "European power adapter (type C or E)",
+      "reason": "France uses European sockets."
+    }
+  ],
+  "shopping_list": [],
+  "decision": {
+    "chosen": [
+      "Six business looks from seven clothes and one pair of shoes",
+      "A blazer with every look",
+      "Three small extras"
+    ],
+    "rejected": [
+      "Calendar events: the Budapest trip is on the same days, so the user should first say which one is real",
+      "Heels: the flat boots are formal enough and take one pair less",
+      "Shopping list: the wardrobe covers the trip",
+      "Email draft: there is no special event"
+    ],
+    "reason": "A carry-on business trip works best with one blazer over tops, bottoms and a dress that all match."
+  }
+}

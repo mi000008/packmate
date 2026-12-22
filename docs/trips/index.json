@@ -1,8 +1,37 @@
 [
   {
+    "trip_id": "6bb7d074-2ff8-4b84-99f9-1891887fb7d5",
+    "destination": "Paris",
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-31",
+    "occasions": "Nature"
+  },
+  {
+    "trip_id": "78183b85-3e8e-421f-ab36-cbd3d9cef6f6",
+    "destination": "Paris",
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-31",
+    "occasions": "Party"
+  },
+  {
+    "trip_id": "fdd48ec6-03e7-4c43-9813-d0ffaffd73fb",
+    "destination": "Paris, France",
+    "start_date": "2027-03-08",
+    "end_date": "2027-03-12",
+    "occasions": "Sightseeing, Elegant dinner"
+  },
+  {
     "trip_id": "489218f1-c669-43b2-8304-088d62839cab",
     "destination": "Budapest",
     "start_date": "2027-05-05",
-    "end_date": "2027-05-08"
+    "end_date": "2027-05-08",
+    "occasions": "Sightseeing"
+  },
+  {
+    "trip_id": "34b9dccb-84b6-4d21-a06f-4aa1f957de1c",
+    "destination": "Paris",
+    "start_date": "2027-05-05",
+    "end_date": "2027-05-10",
+    "occasions": "Business"
   }
 ]

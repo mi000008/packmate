@@ -68,10 +68,10 @@ Use concepts from human-computer interface guidelines and app design principles.
 - Result (link or screenshot): https://mi000008.github.io/packmate/#trip=489218f1-c669-43b2-8304-088d62839cab. The Sheet is filled in, and the calendar has one event per look
 
 ### Run 2
-- Input:
-- Path the agent chose:
-- Why it chose it:
-- Result (link or screenshot):
+- Input: Paris, 8 to 12 March 2027, checked suitcase, elegant dinner, a lot of walking, only high heels packed (2026-12-22)
+- Path the agent chose: suggested flat boots from the wardrobe, then daily looks, a dinner look, a shopping list (sneakers and a waterproof jacket) and calendar events
+- Why it chose it: heels do not suit long walks, the feet need a second pair, and rain is likely on half of the days
+- Result (link or screenshot): https://mi000008.github.io/packmate/#trip=fdd48ec6-03e7-4c43-9813-d0ffaffd73fb. The restaurant draft is still to do
 
 ## 5. Three test cases
 
