@@ -65,7 +65,7 @@ Use concepts from human-computer interface guidelines and app design principles.
 - Input: Budapest, 5 to 8 May 2027, carry-on only, sightseeing (2026-12-22)
 - Path the agent chose: daily looks, packing list and extras. No shopping list and no email draft
 - Why it chose it: the wardrobe covers the trip and there is no special event
-- Result (link or screenshot): https://mi000008.github.io/packmate/#trip=489218f1-c669-43b2-8304-088d62839cab. The Sheet tabs and calendar events are still to do
+- Result (link or screenshot): https://mi000008.github.io/packmate/#trip=489218f1-c669-43b2-8304-088d62839cab. The Sheet is filled in. Calendar events are still to do
 
 ### Run 2
 - Input:
