@@ -34,6 +34,7 @@ Answers to the open questions in the PRD:
 |---|---|---|
 | 2026-12-22 | Build the chatbot and live site first, not the skill | Claude Code first suggested starting with the skill. The user asked to start with the chatbot on a live site |
 | 2026-12-22 | Use Firebase AI Logic for the chatbot, instead of an AI key in Apps Script | It works on the free Spark plan and fits the Firebase site |
+| 2026-12-22 | Host the site on GitHub Pages instead of Firebase Hosting. Firebase stays for the chatbot AI | Firebase Hosting needed a terminal and a login code for each release, which was hard on an iPad. GitHub Pages updates the site after each push |
 
 ## 2. Main decisions, and why
 Use concepts from human-computer interface guidelines and app design principles.
