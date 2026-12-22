@@ -6,11 +6,34 @@ Mark course concepts in **bold**.
 ## 1. Initial plan from Plan Mode, and what changed
 **Original plan (paste it here):**
 
+Approved on 2026-12-22. Each step starts only after the previous one is tested and approved.
+
+1. Live page: a simple screen on Firebase Hosting with the PRD visual style.
+2. Chatbot: Firebase AI Logic with Gemini, system instructions and style guide as files in the repository, quick-reply buttons.
+3. Trip summary: the user reviews it before saving; the app checks dates and luggage.
+4. Save to Google Sheets: create the tabs and connect the app.
+5. `packing-stylist` skill.
+6. Agent: reads the trip, wardrobe, weather and `agent-log.md`, then writes to the Sheet.
+7. Google Calendar events and Gmail drafts, with no duplicates. Never send.
+8. Results in the app: looks, packing list, shopping list, the agent's reasons and the avatar.
+9. Daily automation: checklist for trips that start tomorrow.
+10. Final tests: the 3 demo scenarios and 3 test cases in the PRD.
+
+Answers to the open questions in the PRD:
+
+| Question | Chosen | Alternative |
+|---|---|---|
+| Save trips without exposing a key | Google Apps Script web app that only adds trips and checks every field | Firestore, copied to the Sheet later |
+| Weather data | Open-Meteo: forecast for near trips, past years for later trips (free access to past data still to be tested) | Monthly climate table in the repository |
+| Starting the agent | Manually in Claude Code | On a schedule |
+| Free AI quota runs out | Fixed questions with the same quick-reply buttons | A notice and a ready-made example trip |
+
 **What changed, and why:**
 
 | Date | Change | Why |
 |---|---|---|
-| | | |
+| 2026-12-22 | Build the chatbot and live site first, not the skill | Claude Code first suggested starting with the skill. The user asked to start with the chatbot on a live site |
+| 2026-12-22 | Use Firebase AI Logic for the chatbot, instead of an AI key in Apps Script | It works on the free Spark plan and fits the Firebase site |
 
 ## 2. Main decisions, and why
 Use concepts from human-computer interface guidelines and app design principles.
