@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A personal travel stylist that helps you get your suitcase ready.">
+  <meta name="theme-color" content="#fbf0ee">
+  <title>TripStylist</title>
+  <link rel="icon" href="suitcase.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">TripStylist</header>
+
+  <main>
+    <img class="mascot" src="suitcase.svg" alt="A small smiling suitcase, your stylist" width="200" height="220">
+    <h1>Where are we packing for?</h1>
+    <p class="intro">I am your personal stylist. Tell me about your trip, and I will help you pack light and dress well.</p>
+
+    <!-- The chat is connected in step 2. Until then the field stays disabled. -->
+    <form class="composer">
+      <label class="visually-hidden" for="message">Describe your trip</label>
+      <input id="message" type="text" placeholder="Paris, five days in March" aria-describedby="chat-status" disabled>
+      <button type="submit" disabled>Send</button>
+    </form>
+    <p id="chat-status" class="status">The chat is not open yet.</p>
+  </main>
+</body>
+</html>
