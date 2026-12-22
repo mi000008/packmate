@@ -40,7 +40,8 @@ export async function connectStylist() {
           optionalProperties: ["trip"],
         }),
       },
-    }
+    },
+    { timeout: 20000 } // Stop waiting after 20 seconds, so the user is never stuck.
   );
   // We keep the history ourselves. The SDK chat object stops working after one failed message.
   let history = [];
@@ -58,5 +59,5 @@ export async function connectStylist() {
 // True when trying again will not help: no quota left, or the AI is not available.
 export function isUnavailable(error) {
   const status = error.customErrorData?.status;
-  return status === 429 || status === 403 || status === 404 || error.code === "api-not-enabled";
+  return status === 429 || status === 401 || status === 403 || status === 404 || error.code === "api-not-enabled";
 }
