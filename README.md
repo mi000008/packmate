@@ -4,7 +4,7 @@ A personal travel stylist: the user describes a trip in a chat, and an agent hel
 
 **Status:** in planning.
 
-**Live app:** to be added
+**Live app:** https://mi000008.github.io/packmate/
 
 ## Planned components
 - **Chatbot:** collects the trip details in natural language
