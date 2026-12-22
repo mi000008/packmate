@@ -1,4 +1,4 @@
-import { connectStylist, isUnavailable } from "./stylist.js";
+import { connectStylist, isUnavailable, reasonFor } from "./stylist.js";
 import { startFixedQuestions } from "./fixed-questions.js";
 import { showSummary } from "./summary.js";
 import { fields, findProblem, isComplete, luggageOptions } from "./trip.js";
@@ -85,13 +85,13 @@ function show({ reply, ask, input: type = "text", trip }) {
   scrollToEnd();
 }
 
-function switchToFixedQuestions(text) {
+function switchToFixedQuestions(text, error) {
   const firstMessage = log.querySelectorAll(".message.user").length === 1;
   fixed = startFixedQuestions();
-  addMessage("stylist", "Let me ask you a few short questions.");
+  addMessage("stylist", `The AI is not available right now (${reasonFor(error)}). Let me ask you a few short questions.`);
   show(fixed.first);
-  // Offer the first message as the destination, so the user does not have to type it again.
-  if (firstMessage && text.length <= 40) input.value = text;
+  // Offer a short first message, such as "New York", as the destination. A sentence is not a place.
+  if (firstMessage && text.split(/\s+/).length <= 2) input.value = text;
 }
 
 // Tries again by itself, so the user never has to repeat a message.
@@ -124,8 +124,8 @@ async function send(text) {
       const answer = await askStylist(text);
       appNote = "";
       show(answer);
-    } catch {
-      switchToFixedQuestions(text);
+    } catch (error) {
+      switchToFixedQuestions(text, error);
     }
     setBusy(false);
   }

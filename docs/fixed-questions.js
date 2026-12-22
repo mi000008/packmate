@@ -2,7 +2,7 @@
 import { findProblem } from "./trip.js";
 
 const questions = [
-  { key: "destination", text: "Where are you going?" },
+  { key: "destination", text: "Where are you going? Write only the city and country." },
   { key: "start_date", text: "Which day do you leave?", input: "date" },
   { key: "end_date", text: "Which day do you come back?", input: "date" },
   { key: "occasions", text: "What are the occasions?", ask: "occasions" },

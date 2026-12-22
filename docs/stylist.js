@@ -21,10 +21,12 @@ export async function connectStylist() {
   ]);
 
   const app = initializeApp(firebaseConfig);
-  appCheck.initializeAppCheck(app, {
+  const protection = appCheck.initializeAppCheck(app, {
     provider: new appCheck.ReCaptchaEnterpriseProvider(recaptchaSiteKey),
     isTokenAutoRefreshEnabled: true,
   });
+  // Ask for the permission now, so a problem with App Check shows its real reason.
+  await withTimeLimit(appCheck.getToken(protection));
 
   const today = new Date().toDateString();
   const model = ai.getGenerativeModel(
@@ -72,6 +74,16 @@ function withTimeLimit(promise) {
 
 // True when trying again will not help: no quota left, or the AI is not available.
 export function isUnavailable(error) {
-  const status = error.customErrorData?.status;
-  return status === 429 || status === 401 || status === 403 || status === 404 || error.code === "api-not-enabled" || error.code === "too-slow";
+  const { code = "" } = error;
+  if (code.startsWith("appCheck/")) return !["appCheck/recaptcha-error", "appCheck/fetch-network-error"].includes(code);
+  return [401, 403, 404, 429].includes(statusOf(error)) || code === "api-not-enabled" || code === "too-slow";
+}
+
+function statusOf(error) {
+  return error.customErrorData?.status ?? error.customData?.httpStatus;
+}
+
+// A short code that explains why the AI did not answer, such as "fetch-error 401".
+export function reasonFor(error) {
+  return [error.code ?? error.name, statusOf(error)].filter(Boolean).join(" ");
 }
