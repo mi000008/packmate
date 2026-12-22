@@ -49,6 +49,8 @@ Use concepts from human-computer interface guidelines and app design principles.
 |---|---|---|---|
 | 2026-12-22 | Used the chat object of the Firebase SDK to keep the conversation | A browser test showed that after one failed message, trying again never worked | The app keeps its own history and only stores messages that got an answer |
 | 2026-12-22 | The first chatbot instructions let the AI ask a question and show the summary in the same reply | The summary closes the chat, so the user could not answer | The instructions now say: ask about missing optional details first, and never put a question in the summary reply |
+| 2026-12-22 | When the AI failed, the chatbot asked the user to send the same message again | The user had to repeat it up to three times. The cause was Firebase App Check, which started to block the AI because the site is not registered yet | The app tries again by itself. If the AI is blocked, it goes straight to the fixed questions and keeps the first message |
+| 2026-12-22 | The conversation ended after "Saved" | The user did not know what to do next | The chat stays open after saving: the user can ask packing questions or add another trip |
 | 2026-12-22 | Scrolled to the newest message with a fixed margin | On a phone screen, the quick-reply buttons covered the last question | The page now scrolls to the end after the buttons appear |
 
 ## 4. Two agent runs with different paths

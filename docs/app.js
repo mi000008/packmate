@@ -15,12 +15,11 @@ const input = document.querySelector("#message");
 const button = form.querySelector("button");
 const status = document.querySelector("#chat-status");
 const replyArea = document.querySelector(".reply-area");
-const summary = document.querySelector("#summary");
 
 let stylist = connectStylist();
 stylist.catch(() => {}); // A failed connection is handled when the first message is sent.
 let fixed = null; // Set when the chat switches to the fixed questions.
-let failures = 0;
+let appNote = ""; // Something the AI should know that the user did not type.
 
 function addMessage(author, text) {
   const message = document.createElement("p");
@@ -73,7 +72,11 @@ function show({ reply, ask, input: type = "text", trip }) {
   if (ask === "summary") {
     if (isComplete(trip)) {
       replyArea.hidden = true;
-      showSummary(summary, trip);
+      const box = document.createElement("section");
+      box.className = "summary";
+      box.setAttribute("aria-label", "Trip summary");
+      log.append(box);
+      showSummary(box, trip, afterSaving);
     } else {
       const field = fields.find(({ key }) => findProblem(key, trip ?? {}));
       addMessage("stylist", `One detail needs fixing first. ${field.label}: ${findProblem(field.key, trip ?? {})}`);
@@ -82,10 +85,29 @@ function show({ reply, ask, input: type = "text", trip }) {
   scrollToEnd();
 }
 
-function switchToFixedQuestions() {
+function switchToFixedQuestions(text) {
+  const firstMessage = log.querySelectorAll(".message.user").length === 1;
   fixed = startFixedQuestions();
-  addMessage("stylist", "I cannot chat freely right now, so I will ask a few short questions instead.");
+  addMessage("stylist", "Let me ask you a few short questions.");
   show(fixed.first);
+  // Offer the first message as the destination, so the user does not have to type it again.
+  if (firstMessage && text.length <= 40) input.value = text;
+}
+
+// Tries again by itself, so the user never has to repeat a message.
+async function askStylist(text) {
+  for (let attempt = 1; ; attempt += 1) {
+    try {
+      const send = await stylist;
+      return await send(appNote + text);
+    } catch (error) {
+      console.error(error);
+      if (isUnavailable(error) || attempt === 3) throw error;
+      stylist = stylist.catch(() => connectStylist());
+      stylist.catch(() => {});
+      await new Promise((resolve) => setTimeout(resolve, attempt * 1000));
+    }
+  }
 }
 
 async function send(text) {
@@ -96,29 +118,33 @@ async function send(text) {
 
   if (fixed) {
     show(fixed.answer(text));
-    if (!replyArea.hidden) input.focus({ preventScroll: true });
-    return;
-  }
-
-  setBusy(true);
-  try {
-    const answer = await (await stylist)(text);
-    failures = 0;
-    show(answer);
-  } catch (error) {
-    console.error(error);
-    failures += 1;
-    if (isUnavailable(error) || failures > 1) {
-      switchToFixedQuestions();
-    } else {
-      stylist = stylist.catch(() => connectStylist());
-      stylist.catch(() => {});
-      addMessage("stylist", "I did not catch that. Please send it again.");
-      input.value = text;
+  } else {
+    setBusy(true);
+    try {
+      const answer = await askStylist(text);
+      appNote = "";
+      show(answer);
+    } catch {
+      switchToFixedQuestions(text);
     }
+    setBusy(false);
   }
-  setBusy(false);
   if (!replyArea.hidden) input.focus({ preventScroll: true });
+}
+
+// After saving, the conversation goes on.
+function afterSaving(trip) {
+  replyArea.hidden = false;
+  if (fixed) {
+    fixed = startFixedQuestions();
+    addMessage("stylist", "Your trip is saved. Your looks and packing list come next, but they are not ready yet. Do you want to add another trip?");
+    show(fixed.first);
+  } else {
+    appNote = `[App note: the user saved this trip: ${JSON.stringify(trip)}] `;
+    addMessage("stylist", "Your trip is saved. Your looks and packing list come next, but they are not ready yet. Until then, ask me anything about packing for it, or tell me about another trip.");
+    input.placeholder = "What shoes should I take?";
+    scrollToEnd();
+  }
 }
 
 form.addEventListener("submit", (event) => {

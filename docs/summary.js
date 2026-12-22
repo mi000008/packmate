@@ -5,9 +5,8 @@ function make(tag, text = "", props = {}) {
   return Object.assign(document.createElement(tag), { textContent: text, ...props });
 }
 
-export function showSummary(box, firstTrip) {
+export function showSummary(box, firstTrip, onSaved) {
   let trip = { ...firstTrip, trip_id: crypto.randomUUID() };
-  box.hidden = false;
   review();
 
   function review() {
@@ -27,7 +26,8 @@ export function showSummary(box, firstTrip) {
       try {
         await saveTrip(trip);
         actions.remove();
-        status.textContent = "Saved. Your trip is in the travel list.";
+        status.textContent = "Saved";
+        onSaved(trip);
       } catch (error) {
         edit.disabled = save.disabled = false;
         status.textContent = error.message;
