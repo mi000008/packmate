@@ -53,3 +53,8 @@ No personal information here.
 - **Situation:** both trips had the same dates. The user asked to remove the Paris trip of 24 December, and both are in Paris.
 - **Done:** both taken out of `docs/trips/index.json`. The suitcase files stay, so they can be shown again.
 - **Not done yet:** the Sheet rows are still there. These trips never had calendar events.
+
+## 2026-12-29, Paris in May, trip 34b9dccb, removed from the app list
+- **Situation:** it ended on the day the Rome trip starts. The user wants to show only Paris in March and Rome.
+- **Done:** taken out of `docs/trips/index.json`. The suitcase file stays, so it can be shown again.
+- **Not done yet:** the Sheet rows are still there. This trip never had calendar events.
