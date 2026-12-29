@@ -1,5 +1,6 @@
 // Shows the suitcases that the agent has prepared. Each one is a file in the "trips" folder.
 import { fields, readable } from "./trip.js";
+import { avatar } from "./avatar.js";
 
 const ready = document.querySelector("#ready");
 const result = document.querySelector("#result");
@@ -31,11 +32,15 @@ function showTrip(trip) {
     make("h3", "Your looks"),
     ...trip.looks.map((look) => {
       const box = make("section", "", { className: "look" });
-      box.append(
+      const picture = avatar(look.items);
+      const text = make("div");
+      text.append(
         make("h4", `Day ${look.day}: ${look.occasion}`),
         make("p", look.items.map(({ name }) => name).join(", ")),
         make("p", look.reason, { className: "note" })
       );
+      if (picture) box.append(picture);
+      box.append(text);
       return box;
     }),
     make("h3", "In your suitcase"),

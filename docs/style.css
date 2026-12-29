@@ -212,7 +212,13 @@ button:focus-visible {
 .result li { margin-bottom: 0.25rem; }
 .result .note { color: var(--muted); }
 .result .look h4 { margin: 0; }
-.result .look { padding: 1rem 0; border-top: 1px solid var(--line); }
+.result .look { display: flex; align-items: center; gap: 1.25rem; padding: 1.25rem 0; border-top: 1px solid var(--line); }
+.look .avatar { flex: none; width: 8.5rem; padding: 0.75rem 0.5rem 0.25rem; background: var(--tint); border-radius: 4.25rem 4.25rem 0.75rem 0.75rem; }
+
+@media (max-width: 26rem) {
+  .result .look { gap: 1rem; }
+  .look .avatar { width: 7rem; }
+}
 .result a { display: inline-block; padding: 0.625rem 0; color: var(--burgundy); }
 
 .composer {
