@@ -36,6 +36,7 @@ Answers to the open questions in the PRD:
 | 2026-12-22 | Use Firebase AI Logic for the chatbot, instead of an AI key in Apps Script | It works on the free Spark plan and fits the Firebase site |
 | 2026-12-22 | The app reads the prepared suitcases from files in `docs/trips`, which the agent publishes | The program that saves trips stays add-only, so the public address cannot read the Sheet. These files are public, so only synthetic trips go there |
 | 2026-12-22 | Host the site on GitHub Pages instead of Firebase Hosting. Firebase stays for the chatbot AI | Firebase Hosting needed a terminal and a login code for each release, which was hard on an iPad. GitHub Pages updates the site after each push |
+| 2026-12-29 | The daily automation runs in Google Apps Script (`apps-script/Reminder.gs`), not as a Claude Code scheduled task. New trips are still prepared by the agent when the user asks | The scheduled task received every connection of the user's Claude account, also private ones. Apps Script lives inside the test account and cannot reach any other account (minimum permissions) |
 
 ## 2. Main decisions, and why
 Use concepts from human-computer interface guidelines and app design principles.
@@ -59,6 +60,7 @@ Use concepts from human-computer interface guidelines and app design principles.
 | 2026-12-22 | Told the user to register the site in App Check with classic reCAPTCHA | The Firebase console showed that classic reCAPTCHA is discontinued and its field is disabled | We use Fraud Defense (formerly reCAPTCHA Enterprise) with the same site key. No secret key is needed |
 | 2026-12-22 | Scrolled to the newest message with a fixed margin | On a phone screen, the quick-reply buttons covered the last question | The page now scrolls to the end after the buttons appear |
 | 2026-12-29 | The page of a prepared suitcase showed the looks only as text | The avatar was in the PRD and in the design, but its drawings were never added to the project. The user noticed that the pictures were missing | `docs/avatar.js` has one drawing per wardrobe item. The app puts the items of each look on the avatar, so new combinations need no new drawing |
+| 2026-12-29 | Created the daily scheduled task with all the connections of the user's Claude account, including private Gmail and a shop | The project may use only the test account. The instructions said so, but the access was still there | The task was paused before its first run, so it never used them. The automation moved to Apps Script in the test account |
 
 ## 4. Two agent runs with different paths
 
