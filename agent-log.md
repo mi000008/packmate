@@ -58,3 +58,11 @@ No personal information here.
 - **Situation:** it ended on the day the Rome trip starts. The user wants to show only Paris in March and Rome.
 - **Done:** taken out of `docs/trips/index.json`. The suitcase file stays, so it can be shown again.
 - **Not done yet:** the Sheet rows are still there. This trip never had calendar events.
+
+## 2026-12-29, Bangkok, trip a79558a6
+- **Situation:** 14 days in April, carry-on only, sightseeing, temples and beach. Only a hat is packed.
+- **Weather:** the weather service could not be reached from this session, so general climate knowledge: about 35°C by day, 27°C at night, some short showers.
+- **Checked first:** no looks, packing list, extras, shopping list or calendar events existed for this trip.
+- **Chosen:** a capsule wardrobe, 14 different looks from 9 clothes and a swimsuit, two temple looks, sneakers on the shopping list, 5 extras, one calendar event for the whole trip.
+- **Rejected:** green skirt (warmer than the linen pants), boots and heels, warm clothes, scarf (the temple tops already cover the shoulders), 14 separate calendar events (too many for one trip), restaurant email (no special event).
+- **Notes:** it was prepared from the Claude chat, not from the Claude Code session. A saved trip to China (3116394e) has some of the same days. Two other saved trips to Thailand (ac82c393 and 91b3e6d9) were not prepared, because they look like earlier versions of this one. The user should confirm.

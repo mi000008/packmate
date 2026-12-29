@@ -1,0 +1,456 @@
+{
+  "trip_id": "a79558a6-9cab-41c6-a0ba-04ca5b6dfee5",
+  "destination": "Bangkok, Thailand",
+  "start_date": "2027-04-05",
+  "end_date": "2027-04-18",
+  "luggage": "Carry-on only",
+  "weather": "Typical April: about 35°C in the day and 27°C at night, humid, with some short showers. This is general climate knowledge, because the weather service was not available.",
+  "looks": [
+    {
+      "day": 1,
+      "occasion": "Sightseeing",
+      "items": [
+        {
+          "item_id": "W07",
+          "name": "Light blue linen shirt"
+        },
+        {
+          "item_id": "W11",
+          "name": "Beige linen pants"
+        },
+        {
+          "item_id": "W20",
+          "name": "Tan flat sandals"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        },
+        {
+          "item_id": "W24",
+          "name": "Straw hat"
+        }
+      ],
+      "reason": "Light linen for the flight and the first hot walk. Wear the hat, so it stays out of the bag."
+    },
+    {
+      "day": 2,
+      "occasion": "Temples",
+      "items": [
+        {
+          "item_id": "W05",
+          "name": "Cream silk blouse"
+        },
+        {
+          "item_id": "W11",
+          "name": "Beige linen pants"
+        },
+        {
+          "item_id": "W20",
+          "name": "Tan flat sandals"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        }
+      ],
+      "reason": "The blouse covers the shoulders and the linen pants cover the knees, as temples ask."
+    },
+    {
+      "day": 3,
+      "occasion": "Sightseeing",
+      "items": [
+        {
+          "item_id": "W06",
+          "name": "White cotton T-shirt"
+        },
+        {
+          "item_id": "W27",
+          "name": "White tailored shorts"
+        },
+        {
+          "item_id": "W20",
+          "name": "Tan flat sandals"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        },
+        {
+          "item_id": "W24",
+          "name": "Straw hat"
+        }
+      ],
+      "reason": "The coolest pair of basics for a day of about 35°C."
+    },
+    {
+      "day": 4,
+      "occasion": "Sightseeing",
+      "items": [
+        {
+          "item_id": "W15",
+          "name": "Terracotta summer dress"
+        },
+        {
+          "item_id": "W20",
+          "name": "Tan flat sandals"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        },
+        {
+          "item_id": "W24",
+          "name": "Straw hat"
+        }
+      ],
+      "reason": "One light dress is the easiest answer to the heat."
+    },
+    {
+      "day": 5,
+      "occasion": "Temples",
+      "items": [
+        {
+          "item_id": "W06",
+          "name": "White cotton T-shirt"
+        },
+        {
+          "item_id": "W11",
+          "name": "Beige linen pants"
+        },
+        {
+          "item_id": "W20",
+          "name": "Tan flat sandals"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        }
+      ],
+      "reason": "Covered shoulders and knees again, with a cotton T-shirt that can be washed."
+    },
+    {
+      "day": 6,
+      "occasion": "Beach",
+      "items": [
+        {
+          "item_id": "W25",
+          "name": "Black swimsuit"
+        },
+        {
+          "item_id": "W16",
+          "name": "White beach dress"
+        },
+        {
+          "item_id": "W20",
+          "name": "Tan flat sandals"
+        },
+        {
+          "item_id": "W24",
+          "name": "Straw hat"
+        }
+      ],
+      "reason": "Swimsuit with a white cover-up, and the hat for the strong sun."
+    },
+    {
+      "day": 7,
+      "occasion": "Sightseeing",
+      "items": [
+        {
+          "item_id": "W05",
+          "name": "Cream silk blouse"
+        },
+        {
+          "item_id": "W26",
+          "name": "Denim shorts"
+        },
+        {
+          "item_id": "W20",
+          "name": "Tan flat sandals"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        }
+      ],
+      "reason": "Silk makes simple shorts more elegant. A good day to wash the T-shirt and linen."
+    },
+    {
+      "day": 8,
+      "occasion": "Sightseeing",
+      "items": [
+        {
+          "item_id": "W28",
+          "name": "Short pink dress"
+        },
+        {
+          "item_id": "W20",
+          "name": "Tan flat sandals"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        },
+        {
+          "item_id": "W24",
+          "name": "Straw hat"
+        }
+      ],
+      "reason": "A short, light dress for a hot day without temples."
+    },
+    {
+      "day": 9,
+      "occasion": "Sightseeing",
+      "items": [
+        {
+          "item_id": "W06",
+          "name": "White cotton T-shirt"
+        },
+        {
+          "item_id": "W26",
+          "name": "Denim shorts"
+        },
+        {
+          "item_id": "W20",
+          "name": "Tan flat sandals"
+        }
+      ],
+      "reason": "Songkran, the water festival, usually starts on 13 April. Cotton and denim can get wet, and the bag stays dry in the room."
+    },
+    {
+      "day": 10,
+      "occasion": "Beach",
+      "items": [
+        {
+          "item_id": "W25",
+          "name": "Black swimsuit"
+        },
+        {
+          "item_id": "W07",
+          "name": "Light blue linen shirt"
+        },
+        {
+          "item_id": "W26",
+          "name": "Denim shorts"
+        },
+        {
+          "item_id": "W20",
+          "name": "Tan flat sandals"
+        },
+        {
+          "item_id": "W24",
+          "name": "Straw hat"
+        }
+      ],
+      "reason": "The linen shirt, open over the swimsuit, protects the shoulders from the sun."
+    },
+    {
+      "day": 11,
+      "occasion": "Sightseeing",
+      "items": [
+        {
+          "item_id": "W07",
+          "name": "Light blue linen shirt"
+        },
+        {
+          "item_id": "W27",
+          "name": "White tailored shorts"
+        },
+        {
+          "item_id": "W20",
+          "name": "Tan flat sandals"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        },
+        {
+          "item_id": "W24",
+          "name": "Straw hat"
+        }
+      ],
+      "reason": "Blue linen and white shorts stay cool on a long walk."
+    },
+    {
+      "day": 12,
+      "occasion": "Sightseeing",
+      "items": [
+        {
+          "item_id": "W05",
+          "name": "Cream silk blouse"
+        },
+        {
+          "item_id": "W27",
+          "name": "White tailored shorts"
+        },
+        {
+          "item_id": "W20",
+          "name": "Tan flat sandals"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        }
+      ],
+      "reason": "All light colors for the strong sun, and elegant enough for the evening."
+    },
+    {
+      "day": 13,
+      "occasion": "Sightseeing",
+      "items": [
+        {
+          "item_id": "W15",
+          "name": "Terracotta summer dress"
+        },
+        {
+          "item_id": "W07",
+          "name": "Light blue linen shirt"
+        },
+        {
+          "item_id": "W20",
+          "name": "Tan flat sandals"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        }
+      ],
+      "reason": "The dress again, new with the open linen shirt, which also helps with cold air conditioning."
+    },
+    {
+      "day": 14,
+      "occasion": "Sightseeing",
+      "items": [
+        {
+          "item_id": "W06",
+          "name": "White cotton T-shirt"
+        },
+        {
+          "item_id": "W07",
+          "name": "Light blue linen shirt"
+        },
+        {
+          "item_id": "W11",
+          "name": "Beige linen pants"
+        },
+        {
+          "item_id": "W20",
+          "name": "Tan flat sandals"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        },
+        {
+          "item_id": "W24",
+          "name": "Straw hat"
+        }
+      ],
+      "reason": "Long and layered for the cold plane, with the shirt open over the T-shirt."
+    }
+  ],
+  "packing_list": [
+    {
+      "item_id": "W05",
+      "name": "Cream silk blouse"
+    },
+    {
+      "item_id": "W06",
+      "name": "White cotton T-shirt"
+    },
+    {
+      "item_id": "W07",
+      "name": "Light blue linen shirt"
+    },
+    {
+      "item_id": "W11",
+      "name": "Beige linen pants"
+    },
+    {
+      "item_id": "W15",
+      "name": "Terracotta summer dress"
+    },
+    {
+      "item_id": "W16",
+      "name": "White beach dress"
+    },
+    {
+      "item_id": "W20",
+      "name": "Tan flat sandals"
+    },
+    {
+      "item_id": "W23",
+      "name": "Leather handbag"
+    },
+    {
+      "item_id": "W24",
+      "name": "Straw hat"
+    },
+    {
+      "item_id": "W25",
+      "name": "Black swimsuit"
+    },
+    {
+      "item_id": "W26",
+      "name": "Denim shorts"
+    },
+    {
+      "item_id": "W27",
+      "name": "White tailored shorts"
+    },
+    {
+      "item_id": "W28",
+      "name": "Short pink dress"
+    }
+  ],
+  "extras": [
+    {
+      "item": "Waterproof phone pouch",
+      "reason": "The Songkran water festival is usually on 13 to 15 April, during your trip."
+    },
+    {
+      "item": "Insect repellent",
+      "reason": "For evenings outside in the heat."
+    },
+    {
+      "item": "Sunscreen",
+      "reason": "The April sun is very strong, in the city and on the beach."
+    },
+    {
+      "item": "Small umbrella",
+      "reason": "April can bring short, heavy showers."
+    },
+    {
+      "item": "Universal power adapter",
+      "reason": "Thai sockets may not fit your plugs."
+    }
+  ],
+  "shopping_list": [
+    {
+      "missing_item": "Comfortable breathable sneakers",
+      "why": "Two weeks of sightseeing need a second pair to alternate with the sandals, and the closed shoes in the wardrobe are too warm.",
+      "suggestions": "White or beige canvas sneakers, already broken in before the trip"
+    }
+  ],
+  "decision": {
+    "chosen": [
+      "Capsule wardrobe: 9 clothes and a swimsuit make 14 different looks",
+      "Two temple looks that cover shoulders and knees",
+      "The hat you already packed, for the sun",
+      "Flat sandals from the wardrobe, and sneakers on the shopping list",
+      "One calendar event for the whole trip, with all the looks inside",
+      "One wash around day 7",
+      "Five small extras"
+    ],
+    "rejected": [
+      "Green midi skirt: it covers the knees, but it is warmer than the linen pants",
+      "Boots and heels: too warm, or not made for walking",
+      "Coat, sweaters and jeans: too warm for about 35°C",
+      "Burgundy scarf: too warm, and the temple tops already cover the shoulders",
+      "Evening dress: no elegant dinner was planned",
+      "14 separate calendar events: too many for one trip",
+      "Restaurant email draft: there is no special event"
+    ],
+    "reason": "Two weeks with only a carry-on works when everything matches. Three tops and three bottoms in light colors combine freely, and three dresses add variety."
+  }
+}

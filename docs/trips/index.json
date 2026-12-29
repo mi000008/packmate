@@ -7,6 +7,13 @@
     "occasions": "Sightseeing, Elegant dinner"
   },
   {
+    "trip_id": "a79558a6-9cab-41c6-a0ba-04ca5b6dfee5",
+    "destination": "Bangkok, Thailand",
+    "start_date": "2027-04-05",
+    "end_date": "2027-04-18",
+    "occasions": "Sightseeing, temples, beach"
+  },
+  {
     "trip_id": "2608f364-bb7d-4fff-b318-42dcc05d9ac4",
     "destination": "Rome",
     "start_date": "2027-05-10",

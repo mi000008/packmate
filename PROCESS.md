@@ -76,6 +76,10 @@ Use concepts from human-computer interface guidelines and app design principles.
 - Why it chose it: heels do not suit long walks, the feet need a second pair, and rain is likely on half of the days
 - Result (link or screenshot): https://mi000008.github.io/packmate/#trip=fdd48ec6-03e7-4c43-9813-d0ffaffd73fb. The restaurant draft is still to do
 
+### More runs that show different decisions (2026-12-29)
+- **Rome**, only high heels packed, sightseeing: flat boots from the wardrobe, and nothing to buy. In Paris the same problem also led to sneakers on the shopping list, because a lot of walking was planned: https://mi000008.github.io/packmate/#trip=2608f364-bb7d-4fff-b318-42dcc05d9ac4
+- **Bangkok**, 14 days, carry-on only: a capsule wardrobe, 14 looks from 9 clothes and a swimsuit, and one calendar event instead of 14: https://mi000008.github.io/packmate/#trip=a79558a6-9cab-41c6-a0ba-04ca5b6dfee5
+
 ## 5. Three test cases
 
 | Test | What we expected | What actually happened |

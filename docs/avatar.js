@@ -50,6 +50,7 @@ const items = {
   },
   W07: {
     kind: 'top',
+    open: '<path d="M88 80C80 87 72 89 67 95C69 130 73 165 67 206L89 209C89 185 89 170 88 150C89 120 91 100 88 80Z" fill="#A9C6DC"/><path d="M112 80C120 87 128 89 133 95C131 130 127 165 133 206L111 209C111 185 111 170 112 150C111 120 109 100 112 80Z" fill="#A9C6DC"/><path d="M88 79L77 91L84 104L90 92ZM112 79L123 91L116 104L110 92Z" fill="#83A6C1"/><path d="M89 100C90 140 89 175 89 207M111 100C110 140 111 175 111 207" fill="none" stroke="#83A6C1" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M74 98C68 110 63 119 60 128" fill="none" stroke="#A9C6DC" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/><path d="M126 98C130 109 133 119 135 129" fill="none" stroke="#A9C6DC" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>',
     body: '<path d="M90 82C82 88 74 90 69 95C70 112 77 126 81 140L80 156H120L119 140C123 126 130 112 131 95C126 90 118 88 110 82Q100 92 90 82Z" fill="#A9C6DC"/><path d="M80 104Q86 120 85 136M120 104Q114 120 115 136" fill="none" stroke="#83A6C1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>',
     sleeves: '<path d="M74 98C68 110 63 119 60 128" fill="none" stroke="#A9C6DC" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/><path d="M126 98C130 109 133 119 135 129" fill="none" stroke="#A9C6DC" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>',
   },
@@ -170,12 +171,14 @@ export function avatar(look) {
   const [outer] = all("outer");
   const [bag] = all("bag");
   const [swim] = all("swim");
-  const tops = dress ? [] : all("top");
+  // A light shirt over a dress, a swimsuit or another top is worn open.
+  const openTop = all("top").find((item, i) => item.open && (dress || swim || i > 0));
+  const tops = dress ? [] : all("top").filter((item) => item !== openTop);
   if (!dress && !swim && !(bottom && tops.length)) return null;
 
   const tucked = bottom?.slim && shoes?.tall;
   const footwear = shoes && (bottom?.wide && !dress ? shoes.foot : shoes.draw);
-  const lower = dress ? dress.draw : (tucked ? bottom.tucked : bottom?.draw) ?? swim.draw;
+  const lower = dress ? dress.draw : (swim?.draw ?? "") + ((tucked ? bottom.tucked : bottom?.draw) ?? "");
   const upper = dress?.body ? [dress] : tops;
   const collar = tops[0]?.collar;
 
@@ -189,6 +192,7 @@ export function avatar(look) {
     // Dresses with straps go over bare shoulders.
     upper.length ? dress?.belt : base.shoulders + lower,
     collar ?? base.neck,
+    openTop?.open,
     outer && outer.front + outer.sleeves,
     base.hands,
     bag?.draw,
