@@ -43,3 +43,8 @@ No personal information here.
 - **Rejected:** heels for sightseeing, sandals (marked for hot weather), casual pieces (not the style asked for), shopping list (the wardrobe covers the trip), a dinner event (no dinner day was given).
 - **Not done yet:** restaurant email draft, because the test Gmail account is not connected.
 - **Notes:** it starts on the last day of the Paris business trip. That is possible, but the user should confirm it.
+
+## 2026-12-29, Budapest, trip 489218f1, removed from the app list
+- **Situation:** it overlapped with the business trip to Paris in May (trip 34b9dccb). The user chose to remove Budapest.
+- **Done:** taken out of `docs/trips/index.json`, so the first page no longer shows it. The suitcase file stays, because `PROCESS.md` links to it as an example run.
+- **Not done yet:** the Sheet rows and the 4 calendar events of this trip are still in the test account.
