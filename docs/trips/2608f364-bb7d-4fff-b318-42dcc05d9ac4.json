@@ -1,0 +1,221 @@
+{
+  "trip_id": "2608f364-bb7d-4fff-b318-42dcc05d9ac4",
+  "destination": "Rome",
+  "start_date": "2027-05-10",
+  "end_date": "2027-05-13",
+  "luggage": "Carry-on only",
+  "weather": "Typical weather, from the same dates in the last three years: 23°C in the day, 13°C at night, and rain on about one day in six.",
+  "looks": [
+    {
+      "day": 1,
+      "occasion": "Sightseeing",
+      "items": [
+        {
+          "item_id": "W05",
+          "name": "Cream silk blouse"
+        },
+        {
+          "item_id": "W10",
+          "name": "Black tailored pants"
+        },
+        {
+          "item_id": "W02",
+          "name": "Black blazer"
+        },
+        {
+          "item_id": "W19",
+          "name": "Tall flat black boots"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        }
+      ],
+      "reason": "A simple, elegant start, with the heaviest pieces on you for the flight."
+    },
+    {
+      "day": 2,
+      "occasion": "Sightseeing",
+      "items": [
+        {
+          "item_id": "W07",
+          "name": "Light blue linen shirt"
+        },
+        {
+          "item_id": "W12",
+          "name": "Green midi skirt"
+        },
+        {
+          "item_id": "W02",
+          "name": "Black blazer"
+        },
+        {
+          "item_id": "W19",
+          "name": "Tall flat black boots"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        }
+      ],
+      "reason": "A light shirt for a 23°C day. The midi skirt covers the knees for churches."
+    },
+    {
+      "day": 3,
+      "occasion": "Sightseeing",
+      "items": [
+        {
+          "item_id": "W05",
+          "name": "Cream silk blouse"
+        },
+        {
+          "item_id": "W12",
+          "name": "Green midi skirt"
+        },
+        {
+          "item_id": "W02",
+          "name": "Black blazer"
+        },
+        {
+          "item_id": "W19",
+          "name": "Tall flat black boots"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        }
+      ],
+      "reason": "The silk blouse makes the skirt more elegant, and the flat boots suit long walks."
+    },
+    {
+      "day": 3,
+      "occasion": "Elegant dinner",
+      "items": [
+        {
+          "item_id": "W14",
+          "name": "Long black dress"
+        },
+        {
+          "item_id": "W02",
+          "name": "Black blazer"
+        },
+        {
+          "item_id": "W17",
+          "name": "Black high heels"
+        },
+        {
+          "item_id": "W22",
+          "name": "Gold clutch"
+        }
+      ],
+      "reason": "A long black dress with the heels you packed, for a short distance only. The blazer is for the 13°C evening. No dinner day was given, so wear it on that evening."
+    },
+    {
+      "day": 4,
+      "occasion": "Sightseeing",
+      "items": [
+        {
+          "item_id": "W07",
+          "name": "Light blue linen shirt"
+        },
+        {
+          "item_id": "W10",
+          "name": "Black tailored pants"
+        },
+        {
+          "item_id": "W02",
+          "name": "Black blazer"
+        },
+        {
+          "item_id": "W19",
+          "name": "Tall flat black boots"
+        },
+        {
+          "item_id": "W23",
+          "name": "Leather handbag"
+        }
+      ],
+      "reason": "Neat and comfortable for a last walk and the trip home."
+    }
+  ],
+  "packing_list": [
+    {
+      "item_id": "W02",
+      "name": "Black blazer"
+    },
+    {
+      "item_id": "W05",
+      "name": "Cream silk blouse"
+    },
+    {
+      "item_id": "W07",
+      "name": "Light blue linen shirt"
+    },
+    {
+      "item_id": "W10",
+      "name": "Black tailored pants"
+    },
+    {
+      "item_id": "W12",
+      "name": "Green midi skirt"
+    },
+    {
+      "item_id": "W14",
+      "name": "Long black dress"
+    },
+    {
+      "item_id": "W17",
+      "name": "Black high heels"
+    },
+    {
+      "item_id": "W19",
+      "name": "Tall flat black boots"
+    },
+    {
+      "item_id": "W22",
+      "name": "Gold clutch"
+    },
+    {
+      "item_id": "W23",
+      "name": "Leather handbag"
+    }
+  ],
+  "extras": [
+    {
+      "item": "Blister plasters",
+      "reason": "Sightseeing in Rome means long walks on cobblestones."
+    },
+    {
+      "item": "Refillable water bottle",
+      "reason": "Rome has many public drinking fountains."
+    },
+    {
+      "item": "Sunscreen",
+      "reason": "You will be outdoors for hours in the May sun."
+    },
+    {
+      "item": "Power adapter for Italy (type C, F or L)",
+      "reason": "Italian sockets may not fit your plugs."
+    }
+  ],
+  "shopping_list": [],
+  "decision": {
+    "chosen": [
+      "Four daily looks and one dinner look, from six clothes",
+      "The heels you already packed, only for the dinner",
+      "Flat boots from the wardrobe for sightseeing",
+      "One calendar event per daily look",
+      "Four small extras"
+    ],
+    "rejected": [
+      "Heels for sightseeing: they only suit short distances",
+      "Sandals: the wardrobe marks them for hot weather, and evenings are 13°C. Check again if the forecast reaches 26°C",
+      "T-shirt, shorts and jeans: you asked for elegant and simple clothes",
+      "Coat and sweaters: too warm for 23°C",
+      "Shopping list: the wardrobe covers the trip",
+      "Dinner event in the calendar: no dinner day was given",
+      "Restaurant email draft: the test Gmail account is not connected"
+    ],
+    "reason": "Two tops and two bottoms that all match make four elegant looks, so everything fits in a carry-on. One long dress is enough for one dinner."
+  }
+}

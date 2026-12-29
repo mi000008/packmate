@@ -34,3 +34,12 @@ No personal information here.
 - **Situation:** the destination is a sentence that says March, but the dates are 22 January to 22 February.
 - **Chosen:** status "needs_info", and questions about the city and the exact dates.
 - **Rejected:** looks and packing list. That would be a guess.
+
+## 2026-12-29, Rome, trip 2608f364
+- **Situation:** 4 days in May, carry-on only, sightseeing and one elegant dinner. The user wants elegant and simple clothes. Only high heels are packed.
+- **Weather:** typical weather of the last three years: 23°C by day, 13°C at night, rain on 17% of the days.
+- **Checked first:** no looks, packing list, extras or calendar events existed for this trip.
+- **Chosen:** 4 daily looks and 1 dinner look from 6 clothes, the packed heels only for the dinner, flat boots for sightseeing, 4 calendar events, 4 extras.
+- **Rejected:** heels for sightseeing, sandals (marked for hot weather), casual pieces (not the style asked for), shopping list (the wardrobe covers the trip), a dinner event (no dinner day was given).
+- **Not done yet:** restaurant email draft, because the test Gmail account is not connected.
+- **Notes:** it starts on the last day of the Paris business trip. That is possible, but the user should confirm it.

@@ -33,5 +33,12 @@
     "start_date": "2027-05-05",
     "end_date": "2027-05-10",
     "occasions": "Business"
+  },
+  {
+    "trip_id": "2608f364-bb7d-4fff-b318-42dcc05d9ac4",
+    "destination": "Rome",
+    "start_date": "2027-05-10",
+    "end_date": "2027-05-13",
+    "occasions": "Sightseeing, elegant dinner"
   }
 ]
