@@ -95,6 +95,12 @@ Use concepts from human-computer interface guidelines and app design principles.
 | Bangkok, 14 days, 32°C, carry-on only | 14 different looks from 8 clothes and 1 pair of shoes |
 | New York, no dates | No looks: the rules say to ask first. With example dates (4 days, 15°C), nothing to buy |
 
+### The automation
+- What it does: every day between 8:00 and 9:00 it looks for trips that start tomorrow, puts the packing checklist in the test calendar, and adds a line to the `automation_log` tab of the Sheet.
+- Switched on: 2026-12-29 at 15:30. The first run, by hand, found no trip for the next day and only logged it.
+- Demo run: 2026-12-29 at 15:31. It created the checklist of the Paris trip in the calendar.
+- First run by the schedule: still to check.
+
 ## 7. Eight course concepts
 Choose 8 from the course glossary.
 

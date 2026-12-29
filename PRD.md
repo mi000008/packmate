@@ -17,7 +17,7 @@ TripStylist is a personal travel stylist. The user describes a trip in a chat. A
 | Chatbot | "Personal Stylist", an elegant, confident consultant who gets straight to the point, with system instructions and a style knowledge base. Collects trip details, answers packing questions, saves the trip | Live web app |
 | Agent | Receives the goal "get this trip ready to pack", then chooses and combines actions | Claude Code |
 | Skill | `packing-stylist`: rules for color, climate, occasion and capsule wardrobes | `.claude/skills/packing-stylist/SKILL.md` |
-| Automation | Every day, finds trips that start tomorrow and prepares a checklist reminder | Claude Code scheduled task |
+| Automation | Every day, finds trips that start tomorrow and prepares a checklist reminder | Google Apps Script, in the test account |
 
 ## 4. Data flow
 1. The user talks to the chatbot in the live app.
