@@ -4,8 +4,13 @@
  * It belongs to the test account, so it cannot reach any other account.
  * It never sends email and never changes or deletes trips.
  *
+ * It can be its own Apps Script project, or a second file in the project of the Sheet.
  * Run startDailyReminder once to switch it on.
  */
+
+// The id in the address of the Sheet. Leave it empty when this file is in the project of the Sheet.
+// The id is not a password, but it is not published here.
+const SHEET_ID = "";
 
 const TIME_ZONE = "Asia/Jerusalem";
 const LOG_TAB = "automation_log";
@@ -73,9 +78,13 @@ function checklist(trip) {
   ].filter(Boolean).join("\n\n");
 }
 
+function openSheet() {
+  return SHEET_ID ? SpreadsheetApp.openById(SHEET_ID) : SpreadsheetApp.getActiveSpreadsheet();
+}
+
 // Returns the rows of a tab as objects, with the first row as the names.
 function readTab(name) {
-  const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheetByName(name);
+  const sheet = openSheet().getSheetByName(name);
   if (!sheet) return [];
   const [names, ...rows] = sheet.getDataRange().getDisplayValues();
   return rows.map((row) => Object.fromEntries(names.map((key, i) => [key, row[i].trim()])));
@@ -83,7 +92,7 @@ function readTab(name) {
 
 // One line for every run, also when there was nothing to do.
 function log(startedBy, result) {
-  const file = SpreadsheetApp.getActiveSpreadsheet();
+  const file = openSheet();
   let sheet = file.getSheetByName(LOG_TAB);
   if (!sheet) {
     sheet = file.insertSheet(LOG_TAB);
