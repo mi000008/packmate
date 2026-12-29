@@ -58,6 +58,7 @@ Use concepts from human-computer interface guidelines and app design principles.
 | 2026-12-22 | The fixed questions offered a whole sentence ("I'm going to Paris on march") as the destination | The app copied any short first message into the field | Only one or two words are copied, and the question asks for the city and country. The app also shows why the AI is not available |
 | 2026-12-22 | Told the user to register the site in App Check with classic reCAPTCHA | The Firebase console showed that classic reCAPTCHA is discontinued and its field is disabled | We use Fraud Defense (formerly reCAPTCHA Enterprise) with the same site key. No secret key is needed |
 | 2026-12-22 | Scrolled to the newest message with a fixed margin | On a phone screen, the quick-reply buttons covered the last question | The page now scrolls to the end after the buttons appear |
+| 2026-12-29 | The page of a prepared suitcase showed the looks only as text | The avatar was in the PRD and in the design, but its drawings were never added to the project. The user noticed that the pictures were missing | `docs/avatar.js` has one drawing per wardrobe item. The app puts the items of each look on the avatar, so new combinations need no new drawing |
 
 ## 4. Two agent runs with different paths
 
