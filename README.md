@@ -8,7 +8,9 @@ A personal travel stylist: the user describes a trip in a chat, and an agent hel
 
 ## Components
 - **Chatbot:** collects the trip details in natural language, on the live site (`docs/`)
-- **Agent:** Claude Code chooses which actions each trip needs, and writes why in `agent-log.md`
+- **Agent:** gets the goal "get this trip ready to pack" and chooses what to do
+  - in the live site (`docs/agent/`): after saving a trip, tap "Prepare my suitcase". Gemini chooses its tools, and plain code checks the result
+  - in Claude Code: also writes to the test Sheet and calendar, and records why in `agent-log.md`
 - **Skill:** `packing-stylist`, our styling and packing rules (`.claude/skills/packing-stylist/SKILL.md`)
 - **Automation:** every morning, Google Apps Script looks for trips that start tomorrow and puts the packing checklist in the test calendar (`apps-script/Reminder.gs`)
 

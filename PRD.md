@@ -15,7 +15,7 @@ TripStylist is a personal travel stylist. The user describes a trip in a chat. A
 | Component | What it does | Where it runs |
 |---|---|---|
 | Chatbot | "Personal Stylist", an elegant, confident consultant who gets straight to the point, with system instructions and a style knowledge base. Collects trip details, answers packing questions, saves the trip | Live web app |
-| Agent | Receives the goal "get this trip ready to pack", then chooses and combines actions | Claude Code |
+| Agent | Receives the goal "get this trip ready to pack", then chooses and combines actions | Live web app (Gemini with tools), and Claude Code for the Sheet and the calendar |
 | Skill | `packing-stylist`: rules for color, climate, occasion and capsule wardrobes | `.claude/skills/packing-stylist/SKILL.md` |
 | Automation | Every day, finds trips that start tomorrow and prepares a checklist reminder | Google Apps Script, in the test account |
 
@@ -25,6 +25,8 @@ TripStylist is a personal travel stylist. The user describes a trip in a chat. A
 3. The agent reads the trip, wardrobe, weather and its own log.
 4. The agent writes looks, packing list and shopping list back to the Sheet, and creates calendar events and email drafts.
 5. The live app shows the result and the agent's reasons.
+
+In the live app, the user can also start the agent right after saving. It reads the same skill and wardrobe, checks the weather, may ask one question, and shows the suitcase at once. That suitcase is kept in the browser of the device, not in the Sheet.
 
 **MCP:** the agent reaches Google Sheets, Calendar and Gmail through MCP connections to the test account.
 

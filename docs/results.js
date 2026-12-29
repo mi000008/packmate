@@ -1,6 +1,8 @@
-// Shows the suitcases that the agent has prepared. Each one is a file in the "trips" folder.
+// Shows the prepared suitcases: the ones from this device, and the examples in the "trips" folder.
 import { fields, readable } from "./trip.js";
 import { avatar } from "./avatar.js";
+import { allSuitcases, findSuitcase, removeSuitcase } from "./suitcases.js";
+import { MOST_DAYS, countDays } from "./packing-rules.js";
 
 const ready = document.querySelector("#ready");
 const result = document.querySelector("#result");
@@ -23,9 +25,9 @@ function list(texts) {
 }
 
 function showTrip(trip) {
-  const { chosen, rejected, reason } = trip.decision;
+  const { chosen, rejected, reason, unmet = [] } = trip.decision;
   result.replaceChildren(
-    make("a", "Back", { href: "#" }),
+    make("a", "See my trips", { href: "#" }),
     make("h2", trip.destination, { tabIndex: -1 }),
     make("p", `${date(trip.start_date)} to ${date(trip.end_date)}. ${trip.luggage}.`, { className: "note" }),
     make("p", trip.weather, { className: "note" }),
@@ -58,6 +60,19 @@ function showTrip(trip) {
     make("h4", "It decided against"),
     list(rejected)
   );
+  if (countDays(trip) > MOST_DAYS) {
+    result.querySelector("h3").after(make("p", `Looks for the first ${MOST_DAYS} days. After that, wash and wear them again.`, { className: "note" }));
+  }
+  if (unmet.length) result.append(make("h4", "Rules it could not meet"), list(unmet));
+  if (findSuitcase(trip.trip_id)) {
+    const remove = make("button", "Remove this suitcase from my list", { type: "button", className: "remove" });
+    remove.onclick = () => {
+      if (!confirm("Remove this suitcase from this device?")) return;
+      removeSuitcase(trip.trip_id);
+      location.hash = "";
+    };
+    result.append(remove);
+  }
 }
 
 // The address decides what is on the screen, so the back button works too.
@@ -66,11 +81,12 @@ async function open() {
   document.body.classList.toggle("showing-result", Boolean(id));
   result.hidden = !id;
   if (!id) return;
+  document.body.classList.remove("chatting"); // So the way back leads to the list of trips.
   try {
-    showTrip(await load(id));
+    showTrip(findSuitcase(id) ?? await load(id));
     result.querySelector("h2").focus({ preventScroll: true });
   } catch {
-    result.replaceChildren(make("a", "Back", { href: "#" }), make("p", "This suitcase is not ready yet."));
+    result.replaceChildren(make("a", "See my trips", { href: "#" }), make("p", "This suitcase is not ready yet."));
   }
   window.scrollTo(0, 0);
 }
@@ -78,11 +94,22 @@ async function open() {
 window.addEventListener("hashchange", open);
 open();
 
-load("index").then((trips) => {
+let examples = [];
+
+function showList() {
+  const trips = [...allSuitcases(), ...examples];
+  ready.querySelectorAll("a").forEach((link) => link.remove());
   for (const trip of trips) {
     const link = make("a", `${trip.destination}: ${trip.occasions}`, { href: `#trip=${trip.trip_id}` });
     link.append(make("span", date(trip.start_date)));
     ready.append(link);
   }
   ready.hidden = !trips.length;
-}).catch(console.error); // Without the list, the chat still works.
+}
+
+window.addEventListener("suitcases-changed", showList);
+showList();
+load("index").then((trips) => {
+  examples = trips;
+  showList();
+}).catch(console.error); // Without the examples, the chat still works.

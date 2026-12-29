@@ -1,4 +1,6 @@
-import { connectStylist, isUnavailable, reasonFor } from "./stylist.js";
+import { connectStylist } from "./stylist.js";
+import { isUnavailable, reasonFor } from "./gemini.js";
+import { showAgentPanel } from "./agent/panel.js";
 import { startFixedQuestions } from "./fixed-questions.js";
 import { showSummary } from "./summary.js";
 import { fields, findProblem, isComplete, luggageOptions } from "./trip.js";
@@ -39,6 +41,14 @@ function setBusy(busy) {
   input.disabled = busy;
   button.disabled = busy;
   status.textContent = busy ? "Your stylist is thinking…" : "";
+}
+
+// Goes back to the first page, with the list of trips. The conversation returns with the next message.
+function seeTrips() {
+  document.body.classList.remove("chatting");
+  replyArea.hidden = false;
+  if (location.hash) location.hash = "";
+  window.scrollTo(0, 0);
 }
 
 function showChoices(ask) {
@@ -138,22 +148,32 @@ async function send(text) {
   if (!replyArea.hidden) input.focus({ preventScroll: true });
 }
 
-// After saving, the conversation goes on.
+// After saving, the agent can prepare the suitcase, and the conversation goes on.
 function afterSaving(trip) {
   replyArea.hidden = false;
   known = {};
   lastAsk = "none";
+  addMessage("stylist", "Your trip is saved. Shall I prepare your suitcase now? You can also ask me about packing, or tell me about another trip.");
+  const panel = document.createElement("section");
+  panel.className = "agent";
+  panel.setAttribute("aria-label", "Packing agent");
+  log.append(panel);
+  showAgentPanel(panel, trip, { onBusy: (busy) => { replyArea.hidden = busy; }, onSeeTrips: seeTrips });
+
   if (fixed) {
     fixed = startFixedQuestions();
-    addMessage("stylist", "Your trip is saved. Next, ask the agent in Claude Code to prepare it. Your suitcase then appears on the first page. Do you want to add another trip?");
-    show(fixed.first);
+    input.placeholder = "Another trip? Write the city and country";
   } else {
     appNote = `[App note: the user saved this trip: ${JSON.stringify(trip)}] `;
-    addMessage("stylist", "Your trip is saved. Next, ask the agent in Claude Code to prepare it. Your suitcase then appears on the first page. Until then, ask me anything about packing for it, or tell me about another trip.");
     input.placeholder = "What shoes should I take?";
-    scrollToEnd();
   }
+  scrollToEnd();
 }
+
+document.querySelector("#home").addEventListener("click", (event) => {
+  event.preventDefault();
+  seeTrips();
+});
 
 form.addEventListener("submit", (event) => {
   event.preventDefault();
