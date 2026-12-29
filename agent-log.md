@@ -48,3 +48,8 @@ No personal information here.
 - **Situation:** it overlapped with the business trip to Paris in May (trip 34b9dccb). The user chose to remove Budapest.
 - **Done:** taken out of `docs/trips/index.json`, so the first page no longer shows it. The suitcase file stays, because `PROCESS.md` links to it as an example run.
 - **Not done yet:** the Sheet rows and the 4 calendar events of this trip are still in the test account.
+
+## 2026-12-29, Paris in December, trips 6bb7d074 and 78183b85, removed from the app list
+- **Situation:** both trips had the same dates. The user asked to remove the Paris trip of 24 December, and both are in Paris.
+- **Done:** both taken out of `docs/trips/index.json`. The suitcase files stay, so they can be shown again.
+- **Not done yet:** the Sheet rows are still there. These trips never had calendar events.
